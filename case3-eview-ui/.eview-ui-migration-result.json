@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "round": 1,
+  "failures": [],
+  "checks": {
+    "imports": "PASS",
+    "select-options": "SKIP",
+    "provider": "PASS",
+    "dark-mode": "PASS",
+    "visibility": "PASS",
+    "wizards": "PASS",
+    "crumbs": "SKIP",
+    "table-defaults": "PASS",
+    "css": "PASS",
+    "token-drift": "PASS",
+    "menu": "PASS",
+    "npm-install": "SKIP"
+  },
+  "advisoryReviews": {
+    "tableDefaults": [],
+    "css": [],
+    "tokenDrift": [],
+    "menu": [
+      {
+        "file": "src/views/feedback-section/index.jsx",
+        "lines": "53-55",
+        "code": "MENU_SELECTABLE_MISSING",
+        "verdict": "false_positive",
+        "response": "误报：check-menu 正则 /<Menu\\b/ 同时匹配 <Menu.Item> 子元素，故报在 53-55 行（Menu.Item）。父 <Menu selectable={true} onClick={...}> 在 line 52 已显式传 selectable（shorthand 已改显式 selectable={true}），Menu 具备选中态。Menu.Item 是 children 子元素，不需要 selectable prop。eview-ui Menu children 驱动用法正确。"
+      }
+    ],
+    "wizards": []
+  },
+  "notes": "阶段2 子 agent 完成 骨架换血+Provider 接线+44 组件替换+82 图标转换后，在验证收尾（npm install 装 @babel/parser）时因 API 503 崩溃；编排 agent 直接收尾验证+写结果。SKIP 原因：(1) npm-install SKIP——.npmrc 默认 registry 指向华为内网 cmc.centralrepo.rnd.huawei.com，外网环境不可达，按用户规则不绕公网、记 SKIP；(2) select-options/crumbs SKIP——两脚本依赖 @babel/parser 做 AST 扫描，npm install 不可达致 parser 缺失，脚本自身降级退出（exit=2 提示未找到 @babel/parser），非转换缺陷。手动核查替代：select-options——SelectPro/SelectCard 用法正确、options 无 data= 残留、选项用 text 非 label；crumbs——Crumbs seprator='/' 正确拼写、无 Breadcrumb 组件残留（仅描述文本提及）、无 items= 残留。待内网确认项：eview-ui 全局样式 import 路径（main.jsx 留 TODO 注释，确认前不写死）；@/components/svg-icon 模块源码待用户提供（消费代码已按 Icon.md 写好，check-imports 跳过该目录，源码缺失不触发门禁）。"
+}
