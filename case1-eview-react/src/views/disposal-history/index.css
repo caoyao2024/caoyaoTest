@@ -1,0 +1,32 @@
+.disposal-history .dh-extra {
+  font-variant-numeric: tabular-nums;
+}
+
+.dh-timeline {
+  margin-top: 0.25rem;
+  padding-right: 0.5rem;
+}
+
+.dh-time {
+  color: var(--color-text-secondary);
+  font: var(--font-caption-m);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.dh-node {
+  min-width: 0;
+}
+
+.dh-node-title {
+  color: var(--color-text-primary);
+  font: var(--font-body-s);
+  font-weight: var(--font-weight-semibold);
+}
+
+.dh-node-desc {
+  margin-top: 0.125rem;
+  color: var(--color-text-secondary);
+  font: var(--font-caption-m);
+  line-height: 1.5;
+}

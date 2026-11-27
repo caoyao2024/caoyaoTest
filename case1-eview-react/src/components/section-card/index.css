@@ -1,0 +1,59 @@
+.section-card {
+  background: var(--color-bg-2);
+  border-radius: var(--radius-container);
+  box-shadow: var(--shadow-card);
+  padding: 0.75rem 1rem 1rem;
+}
+
+.section-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-inline);
+  margin-bottom: 0.75rem;
+}
+
+.section-card-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-text-primary);
+  font: var(--font-headline-s);
+  font-weight: var(--font-weight-semibold);
+}
+
+.section-card-title svg {
+  color: var(--color-brand);
+}
+
+.section-card-extra {
+  color: var(--color-text-secondary);
+  font: var(--font-caption-m);
+}
+
+/* 右侧面板未选中提示态 */
+.panel-hint {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.75rem 1rem 2rem;
+  text-align: center;
+}
+
+.panel-hint svg {
+  color: var(--color-text-placeholder);
+}
+
+.panel-hint p {
+  margin: 0;
+  color: var(--color-text-primary);
+  font: var(--font-body-m);
+  font-weight: var(--font-weight-medium);
+}
+
+.panel-hint span {
+  color: var(--color-text-secondary);
+  font: var(--font-body-s);
+  max-width: 22rem;
+}

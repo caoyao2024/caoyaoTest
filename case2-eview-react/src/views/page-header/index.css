@@ -1,0 +1,52 @@
+.page-header {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.875rem 2rem 0.75rem;
+  border-bottom: 1px solid var(--divider);
+}
+
+.page-header-main {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.page-header-org {
+  color: var(--on-surface);
+  font: var(--font-headline-s);
+  font-weight: var(--font-weight-semibold);
+}
+
+.page-header-report {
+  margin-top: 0.125rem;
+  color: var(--on-surface-variant);
+  font: var(--font-body-s);
+}
+
+.page-header-meta {
+  flex: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.meta-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.meta-label {
+  color: var(--on-surface-variant);
+  font: var(--font-caption-s);
+}
+
+.meta-value {
+  color: var(--on-surface);
+  font: var(--font-body-s);
+  font-variant-numeric: tabular-nums;
+}
+
+.page-header-status {
+  flex: none;
+}

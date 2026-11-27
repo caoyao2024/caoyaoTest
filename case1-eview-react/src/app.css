@@ -1,0 +1,53 @@
+/* 应用骨架 — 吸顶导航 / 通栏指标条 / 吸顶控制条 / 左右分栏（左独立滚动，右固定可见）
+   高度口径：header 48 + 指标区 124(含 margin 8) + 控制条 60 → 滚动 132px 后控制条吸顶于 header 之下，
+   主体列高 calc(100vh - 120px) 恰好填满视口（底部留 12px 呼吸），左右两列各自内部滚动。 */
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg-1);
+  color: var(--color-text-primary);
+  font: var(--font-body-m);
+  padding-bottom: 0.75rem;
+}
+
+.app-root .top-nav {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  flex: none;
+}
+
+.app-root .metrics-zone {
+  flex: none;
+}
+
+.app-root .stream-control {
+  flex: none;
+}
+
+.main-body {
+  flex: none;
+  display: flex;
+  align-items: stretch;
+  gap: var(--spacing-gutter);
+  height: calc(100vh - 120px);
+  min-height: 24rem;
+  padding: 0 var(--spacing-gutter);
+  box-sizing: border-box;
+}
+
+.main-body .stream-col {
+  flex: 0 0 62%;
+}
+
+.context-col {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 0.125rem;
+}

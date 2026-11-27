@@ -1,0 +1,152 @@
+.disposal-panel.is-target {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+.dp-extra {
+  padding: 0.125rem 0.5rem;
+  background: var(--color-info-primary-subtler);
+  border-radius: var(--radius-full);
+  color: var(--color-brand);
+  font: var(--font-caption-m);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 结果提示条 */
+.dp-result {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--color-message-bg-success);
+  border-radius: var(--radius-base);
+}
+
+.dp-result svg {
+  flex: none;
+  color: var(--color-success);
+}
+
+.dp-result-text {
+  flex: 1 1 0;
+  min-width: 0;
+  color: var(--color-text-primary);
+  font: var(--font-caption-m);
+  line-height: 1.5;
+}
+
+.dp-result a {
+  flex: none;
+  color: var(--interactive-link);
+  font: var(--font-caption-m);
+  cursor: pointer;
+}
+
+.dp-result a:hover {
+  color: var(--interactive-link-hover);
+}
+
+/* 表单骨架（H5 + antd 受控） */
+.dp-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.dp-row {
+  display: grid;
+  grid-template-columns: 6.25rem 1fr;
+  gap: 0.75rem;
+  align-items: start;
+}
+
+.form-label {
+  position: relative;
+  color: var(--color-text-primary);
+  font: var(--font-body-m);
+  padding-top: 0.25rem;
+  text-align: left;
+}
+
+.form-label.required::before {
+  content: "*";
+  position: absolute;
+  left: -0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-error);
+  font: var(--font-body-m);
+}
+
+.dp-field {
+  position: relative;
+  min-width: 0;
+}
+
+.form-error {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 0.25rem;
+  color: var(--color-error);
+  font: var(--font-caption-m);
+}
+
+.dp-radio-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4375rem;
+}
+
+.dp-switch-row {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+
+.dp-switch-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.dp-switch-text .form-label {
+  padding-top: 0;
+}
+
+.dp-switch-hint {
+  color: var(--color-text-secondary);
+  font: var(--font-caption-m);
+}
+
+.dp-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* 确认弹窗内容 */
+.dp-confirm-lead {
+  margin: 0 0 0.75rem;
+  color: var(--color-text-primary);
+  font: var(--font-body-m);
+}
+
+.dp-confirm-grid {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  gap: 0.5rem 0.75rem;
+  padding: 0.75rem;
+  background: var(--color-bg-1);
+  border-radius: var(--radius-md);
+}
+
+.dp-confirm-grid span {
+  color: var(--color-text-secondary);
+  font: var(--font-caption-m);
+}
+
+.dp-confirm-grid b {
+  color: var(--color-text-primary);
+  font: var(--font-caption-m);
+  font-weight: var(--font-weight-semibold);
+}

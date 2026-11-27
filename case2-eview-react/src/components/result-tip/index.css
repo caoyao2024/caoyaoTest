@@ -1,0 +1,74 @@
+.result-tip {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-inline);
+  padding: 0.625rem 0.875rem;
+  border-radius: var(--radius-container);
+}
+
+.result-tip-icon {
+  flex: none;
+  margin-top: 0.125rem;
+}
+
+.result-tip-body {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.result-tip-title {
+  color: var(--on-surface);
+  font: var(--font-body-m);
+  font-weight: var(--font-weight-semibold);
+}
+
+.result-tip-desc {
+  margin-top: 0.125rem;
+  color: var(--on-surface-variant);
+  font: var(--font-body-s);
+}
+
+.result-tip-close {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.125rem;
+  border: none;
+  background: transparent;
+  color: var(--on-surface-variant);
+  cursor: pointer;
+  border-radius: var(--radius-base);
+}
+
+.result-tip-close:hover {
+  color: var(--on-surface);
+}
+
+.result-tip-success {
+  background: var(--success-container);
+}
+.result-tip-success .result-tip-icon {
+  color: var(--success);
+}
+
+.result-tip-warning {
+  background: var(--warning-container);
+}
+.result-tip-warning .result-tip-icon {
+  color: var(--critical);
+}
+
+.result-tip-error {
+  background: var(--error-container);
+}
+.result-tip-error .result-tip-icon {
+  color: var(--error);
+}
+
+.result-tip-info {
+  background: var(--info-container);
+}
+.result-tip-info .result-tip-icon {
+  color: var(--info);
+}

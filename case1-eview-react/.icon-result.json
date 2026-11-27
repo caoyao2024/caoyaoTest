@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "round": 1,
+  "mode": "C",
+  "failures": [],
+  "iconCallSites": 52,
+  "confirmed": 15,
+  "residual": 11,
+  "shimRetained": [],
+  "checks": {
+    "icon-shim": "PASS",
+    "icon-names": "PASS",
+    "imports": "PASS"
+  },
+  "confirmedSiteRepairs": [
+    {
+      "file": "src/views/disposal-history/index.jsx",
+      "line": 41,
+      "site": "clipboard-check",
+      "repair": "Residual literal <Icon name=\"clipboard-check\"> → <IconPlusIcPublicClipboard iconSize=\"1.5rem\" iconColor={['currentcolor']} /> (L6 candidate, catalog confirmed); wrapper placeholder at line 27 also replaced with same icon"
+    },
+    {
+      "file": "src/views/event-detail/index.jsx",
+      "line": 29,
+      "site": "mouse-pointer-click",
+      "repair": "Residual literal <Icon name=\"mouse-pointer-click\"> → <IconPlusIcIctPointer iconSize=\"1.5rem\" iconColor={['currentcolor']} /> (L6 candidate, catalog confirmed); wrapper placeholders at lines 27,52 replaced with IconPlusIcBpitTargetPageDisplay (crosshair)"
+    },
+    {
+      "file": "src/views/event-stream/aggregate-card.jsx",
+      "line": 31,
+      "site": "map-pin",
+      "repair": "Residual literal <Icon name=\"map-pin\"> → <IconPlusIcPublicMappinOnMap iconSize=\"0.875rem\" iconColor={['currentcolor']} /> (L6 candidate, catalog confirmed)"
+    },
+    {
+      "file": "src/views/event-stream/event-card.jsx",
+      "line": 72,
+      "site": "map-pin",
+      "repair": "Residual literal <Icon name=\"map-pin\"> → <IconPlusIcPublicMappinOnMap iconSize=\"0.875rem\" iconColor={['currentcolor']} /> (L6 candidate, catalog confirmed)"
+    },
+    {
+      "file": "src/views/event-stream/index.jsx",
+      "line": 40,
+      "site": "list",
+      "repair": "Residual literal <Icon name=\"list\"> → <IconPlusIcPublicListBullet iconSize=\"1rem\" iconColor={['currentcolor']} /> (L3 candidate, catalog confirmed)"
+    },
+    {
+      "file": "src/views/metrics-bar/index.jsx",
+      "line": 15,
+      "site": "trending-up",
+      "repair": "Residual literal <Icon name=\"trending-up\"> → <IconPlusIcPublicSortUp iconSize=\"0.875rem\" iconColor={['currentcolor']} /> (UNMATCHED candidate, catalog confirmed)"
+    },
+    {
+      "file": "src/views/metrics-bar/index.jsx",
+      "line": 20,
+      "site": "triangle-alert",
+      "repair": "Residual literal <Icon name=\"triangle-alert\"> → <IconPlusIcPublicAlert iconSize=\"0.75rem\" iconColor={['currentcolor']} /> (L6 candidate, catalog confirmed); 4 wrapper placeholders (activity/compass/droplets/gauge) also replaced with real catalog icons"
+    },
+    {
+      "file": "src/views/stream-control/index.jsx",
+      "line": 123,
+      "site": "rotate-ccw",
+      "repair": "Residual literal in Button leftIcon → <IconPlusIcCarRotateRight iconSize=\"0.875rem\" iconColor={['currentcolor']} /> (UNMATCHED candidate, catalog confirmed)"
+    },
+    {
+      "file": "src/views/top-nav/index.jsx",
+      "line": 42,
+      "site": "hard-hat",
+      "repair": "Residual literal <Icon name=\"hard-hat\" color=\"#0067D1\"> → <IconPlusIcIctHardIsk iconSize=\"1.25rem\" iconColor={['#0067D1']} /> (UNMATCHED candidate, catalog confirmed, color prop preserved as iconColor)"
+    },
+    {
+      "file": "src/views/top-nav/index.jsx",
+      "line": 95,
+      "site": "bell",
+      "repair": "Residual literal <Icon name=\"bell\"> → <IconPlusIcPublicBellClock iconSize=\"1.25rem\" iconColor={['currentcolor']} /> (L3 candidate, catalog confirmed)"
+    },
+    {
+      "file": "src/views/top-nav/index.jsx",
+      "line": 54,
+      "site": "item.icon",
+      "repair": "Untraced closed-set <Icon name={item.icon}> → {item.icon}; NAV_ITEMS traced to src/constants/stream-meta.jsx, 5 string literals (activity→IconPlusIcPublicHeartWaveform, radar→IconPlusIcCarRadar1, triangle-alert→IconPlusIcPublicAlert, clipboard-list→IconPlusIcPublicClipboard, file-text→IconPlusIcDigitalPowerDpDocText) converted to icon+ elements with import injection"
+    },
+    {
+      "file": "src/constants/stream-meta.jsx",
+      "line": 21,
+      "site": "TYPE_MAP placeholders (droplets/target/arrow-up-down/zap/gauge)",
+      "repair": "5 placeholder IconPlusIcPublicTransverseRectangleTemplate replaced with real catalog icons: droplets→IconPlusIcDigitalPowerHumidity, target→IconPlusIcBpitTargetPageDisplay, arrow-up-down→IconPlusIcIctMoveUpAndDown, zap→IconPlusIcPublicFlash, gauge→IconPlusIcPublicDashboard"
+    },
+    {
+      "file": "src/mock/tunnel.jsx",
+      "line": 11,
+      "site": "SHIELD_PARAMS placeholders (zap/gauge/rotate-cw/compass)",
+      "repair": "4 placeholder IconPlusIcPublicTransverseRectangleTemplate replaced with real catalog icons: zap→IconPlusIcPublicFlash, gauge→IconPlusIcPublicDashboard, rotate-cw→IconPlusIcCarRotateRight, compass→IconPlusIcIctNavigateToPanel"
+    },
+    {
+      "file": "src/views/shield-params/index.jsx",
+      "line": 47,
+      "site": "hard-hat wrapper placeholder",
+      "repair": "Placeholder IconPlusIcPublicTransverseRectangleTemplate replaced with IconPlusIcIctHardIsk (catalog confirmed)"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+.report-cover {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cover-metrics {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.cover-charts {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 0.75rem;
+  align-items: stretch;
+}
+
+/* 底部双栏:报送时间线 | 贷款五级分类 */
+.cover-bottom {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 0.75rem;
+  align-items: stretch;
+}
+
+.cover-classification-block {
+  min-width: 0;
+}
+
+.cell-item {
+  color: var(--on-surface);
+}
+
+.cell-num {
+  font-variant-numeric: tabular-nums;
+  color: var(--on-surface);
+}
+
+.cell-note {
+  color: var(--on-surface-variant);
+  font: var(--font-caption-m);
+}
+
+.tl-node {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  padding-bottom: 0.125rem;
+}
+
+.tl-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.tl-title {
+  color: var(--on-surface);
+  font: var(--font-body-m);
+  font-weight: var(--font-weight-medium);
+}
+
+.tl-time {
+  color: var(--on-surface-variant);
+  font: var(--font-caption-m);
+  font-variant-numeric: tabular-nums;
+}
+
+.tl-desc {
+  color: var(--on-surface-variant);
+  font: var(--font-caption-m);
+}

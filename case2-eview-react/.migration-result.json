@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "round": 1,
+  "failures": [],
+  "checks": {
+    "accordion": "PASS",
+    "chart-options": "PASS",
+    "crumbs": "PASS",
+    "css": "PASS",
+    "dark-mode": "PASS",
+    "divmessage": "PASS",
+    "dropdown": "PASS",
+    "group-jsx": "PASS",
+    "i18n-keys": "PASS",
+    "imports": "PASS",
+    "jsx-extension": "PASS",
+    "messagedialog-defaults": "PASS",
+    "props-preserved": "PASS",
+    "provider": "PASS",
+    "rangepicker": "PASS",
+    "select-form": "PASS",
+    "select-options": "PASS",
+    "steps-defaults": "PASS",
+    "table-defaults": "PASS",
+    "token-drift": "PASS",
+    "relative-imports": "PASS(skip)",
+    "antd-css": "PASS",
+    "npm-install": "SKIP"
+  },
+  "reviews": []
+}
