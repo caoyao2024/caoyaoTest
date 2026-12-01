@@ -1,0 +1,1001 @@
+{
+  "migrationPlanEui": [
+    {
+      "antd": "Empty",
+      "category": "B",
+      "eview": "手写",
+      "importPath": null,
+      "keyDiffs": "**无对应**；见 [handwrite-templates.md](handwrite-templates.md) §5",
+      "ref": "handwrite-templates.md §5",
+      "files": [
+        "app.jsx",
+        "src/views/event-stream/index.jsx"
+      ]
+    },
+    {
+      "antd": "Tag",
+      "category": "A",
+      "eview": "Tag",
+      "importPath": "@cloudsop/eview-ui/Tag",
+      "keyDiffs": "type=\"message\"/\"dot\"/\"status\"（antd 无此分型，默认 message）；color 枚举 default/primary/success/warning/danger/caution + hex（**仅 status/dot 类型生效**）；closable→message 型有 onClose(e)；**disabled（仅 message 型）**；**仅 ICT 3.1 风格**；CheckableTag→selected prop + onClick",
+      "ref": "components/Tag.md",
+      "files": [
+        "src/components/level-tag/index.jsx",
+        "src/components/metric-card/index.jsx",
+        "src/components/status-tag/index.jsx",
+        "src/views/event-detail/index.jsx",
+        "src/views/event-stream/aggregate-card.jsx",
+        "src/views/event-stream/event-card.jsx",
+        "src/views/metrics-bar/index.jsx"
+      ]
+    },
+    {
+      "antd": "Progress",
+      "category": "A",
+      "eview": "ProgressBar",
+      "importPath": "@cloudsop/eview-ui/ProgressBar",
+      "keyDiffs": "percent→**current**；max 默认 100；showInfo→format=\"percent\"（或 \"steps\" 步骤型）；strokeColor→barStyle；size 无对应；formatter(value, precision, format) => string",
+      "ref": "components/ProgressBar.md",
+      "files": [
+        "src/components/param-card/index.jsx",
+        "src/views/event-detail/index.jsx",
+        "src/views/event-stream/event-card.jsx"
+      ]
+    },
+    {
+      "antd": "Timeline",
+      "category": "A",
+      "eview": "TimeLine",
+      "importPath": "@cloudsop/eview-ui/TimeLine",
+      "keyDiffs": "**导出名大写 L（TimeLine 不是 Timeline）**；items→**data=[{title, date, icon?, iconType?, content}]**；iconType: 'success'/'error'/'default'（= antd color 三态）；dot→icon（url）；自定义内容 render(content)（**data 项级 render 函数**）；**第一条数据的 iconType 是内置固定的不受控制**（文档警告）",
+      "ref": "components/TimeLine.md",
+      "files": [
+        "src/views/disposal-history/index.jsx"
+      ]
+    },
+    {
+      "antd": "Radio",
+      "category": "A",
+      "eview": "Radio",
+      "importPath": "@cloudsop/eview-ui/Radio",
+      "keyDiffs": "[Radio] label prop（= children）；onChange(value, event)（首参是值）；labelPosition 默认 after | [Radio.Group] **data=[{value, text}]**（不是 options）；onChange(value, oldValue, event)（带 oldValue）；无 buttonStyle（Radio.Button 场景转 SelectCard）；无 optionType | [Radio.Button / Segmented] data=[{value, text}]；onChange(value, event)（首参即选中值）；defaultValue→初始 value state（**value=null 时取消所有选择**）；size→type（default/small，值域不同）；禁用是 **disable**（不是 disabled，拼写异常表）；仅适合 ≤7 项的单行展示（文档警告）；block 无对应（宽度走 style）；选项带 icon → 并入 text（data 无 icon 字段，text 可传 ReactNode，用 <SvgIcon> 包 inline-flex <div>，见 §选项级图标）",
+      "ref": "components/Radio.md",
+      "files": [
+        "src/views/disposal-panel/index.jsx"
+      ]
+    },
+    {
+      "antd": "Select",
+      "category": "A",
+      "eview": "SelectPro",
+      "importPath": "@cloudsop/eview-ui/SelectPro",
+      "keyDiffs": "[Select mode=\"multiple\"] 删 mode；options=[{text, value}]；value 数组；**onChange(value[], changeValue, event)**；placeholder 同名保留；searchable（= showSearch）；selectAll；getValue()；性能：options ≤500（也可用 SelectPro mode='multiple'，本表主映射 MultipleSelect） | [Select] **受控组件**（value 唯一数据源）；基础下拉 mode='single'（默认可省）；options 项 label→**text**（{text, value, disabled?}）；**placeholder 同名保留**；**onChange(value, options) 两参**（options 是选中项对象/数组——antd labelInValue 的替代）；defaultValue 仅 mount 生效一次——antd defaultValue 转**初始 value state** 更稳（**必须设默认选中值**，无默认时取 options[0].value）；notFoundContent→emptyOptionsMsg；无 allowClear；性能：options ≤500、isVirtualScroll ≤1W 条 | [Select showSearch] 同上 + **onInputChange(value, e) 搜索时必填**（antd onSearch 逻辑迁入）；搜索过滤后仍只能选列表项；输入值可作选中值的场景（AutoComplete）用 InputSelect | [Select（option 含图标 / 节点内容）] SelectPro **无 option 级图标 prop**——antd optionRender 或 antd option[].icon 存在 时，**用 options[].node（ReactNode）承载，不要塞进 text**（text 是 string，放节点不渲染/报错）；text 仍需设**纯字符串**作选中后 Select 框显示值（取 label 文字部分，无文字用 value 兜底）；选中后框里只显 text 不显 node——若业务需选中态也带图标，外层包一层或放弃",
+      "ref": "components/SelectPro.md",
+      "files": [
+        "src/views/disposal-panel/index.jsx",
+        "src/views/stream-control/index.jsx",
+        "src/views/top-nav/index.jsx"
+      ]
+    },
+    {
+      "antd": "DatePicker",
+      "category": "A",
+      "eview": "DatePicker",
+      "importPath": "@cloudsop/eview-ui/DatePicker",
+      "keyDiffs": "[DatePicker] picker→**type**（date/datetime/year/month/week）；value 接受 Date/string/number；placeholder 同名；**disabledDate 回调→range=[start, end] 值数组**（静态范围，动态禁用逻辑需业务前置过滤）；format 支持数组（多格式匹配、展示第一个）；showTime→type=\"datetime\"（可选 ampm）；rules=[{validator, message, required}]；**无 getValue()**（新版用 value+onChange 维护）；ref：focus/blur/validate/clearValidation/hideValidateTips | [DatePicker.RangePicker] import DatePicker from 'eview-ui/DatePicker'; const { RangePicker } = DatePicker;；value=[Date, Date] 数组；placeholder=['开始日期','结束日期'] 数组；可选范围同用 range；separator 设置分隔符；format 仅支持 string（不支持数组）；onChange(date[], detail[]) 两个参数；**JSX 标签 <DatePicker.RangePicker> 改为 <RangePicker>**（成员访问形式改解构变量）",
+      "ref": "components/DatePicker.md",
+      "files": [
+        "src/views/disposal-panel/index.jsx",
+        "src/views/stream-control/index.jsx"
+      ]
+    },
+    {
+      "antd": "Input",
+      "category": "A",
+      "eview": "TextField",
+      "importPath": "@cloudsop/eview-ui/TextField",
+      "keyDiffs": "[Input.Search] **onSearch(value) 触发时机比 antd 宽**——点图标/回车/**文本值变化时均触发**，必须加防抖或只在回车分支处理；onChange(value)（仅值）；onClear(value)；maxLength→**maxLengthInput**；下拉建议 popItems=[{text,value}] 与 onSuggest **互斥不能同设**；labelPosition=\"after\" 布局文档明言不正确，勿用 | [Input.TextArea] onChange(value1, value2, event)；maxLength 自带右下角计数（替代 showCount）；无 autoSize（用 rows/cols）；无 allowClear | [Input] placeholder 同名保留；**onChange(value1, value2, event)**（新值/旧值/事件，**首参是值**）；无 prefix/suffix/addonBefore/addonAfter（手写外层 div 组合）；type 仅 text/password（数字输入用 format=\"number\"）；validator(value, id, type) => {result, message}；无 size/defaultValue（默认值转初始 value state）；ref：getValue()/validate()/focus() | [Input.Password] 加 autoComplete=\"off\"（文档警告 BM 场景必传）",
+      "ref": "components/TextField.md",
+      "files": [
+        "src/views/disposal-panel/index.jsx",
+        "src/views/top-nav/index.jsx"
+      ]
+    },
+    {
+      "antd": "Switch",
+      "category": "A",
+      "eview": "Toggle",
+      "importPath": "@cloudsop/eview-ui/Toggle",
+      "keyDiffs": "checked→**toggled**；onChange→**onToggle(value)**；data=[关值, 开值]（值集合，顺序=关闭/开启）；disabled 正确拼写保留；无 loading/size；文档推荐设置 data 默认值",
+      "ref": "components/Toggle.md",
+      "files": [
+        "src/views/disposal-panel/index.jsx",
+        "src/views/stream-control/index.jsx"
+      ]
+    },
+    {
+      "antd": "Button",
+      "category": "A",
+      "eview": "Button",
+      "importPath": "@cloudsop/eview-ui/Button",
+      "keyDiffs": "[Button（纯文字）] 文字用 text prop（**string\\ | [Button icon={<Icon/>}（带图标）] leftIcon/rightIcon 收 **string**（图标路径 / base64 data URL）——用 useIcon(name,{size,color?}) 主题响应式预载（见 [Icon.md](./Icon.md)）传入：**彩色 status（primary/risk 等）传 color**（primary→'#fff'，固定不翻转）；**default 不传 color**，跟随主题翻转。leftIconProps.{leftHoverIcon,leftDisabledIcon}、rightIconProps.* 同理（hover/disabled 色按需各取一份 useIcon）。源 <Icon name> 不要塞进 leftIcon/rightIcon（ReactNode，不渲染） | [Button.Group] **data 数组驱动**：data=[{text, onClick, ...Button props}]（不是 children） | [Dropdown.Button] text + options=[{text, value, iconUrl?, disable?}] + onClick(value, event) | [Radio.Button / Segmented] data=[{value, text}]；onChange(value, event)（首参即选中值）；defaultValue→初始 value state（**value=null 时取消所有选择**）；size→type（default/small，值域不同）；禁用是 **disable**（不是 disabled，拼写异常表）；仅适合 ≤7 项的单行展示（文档警告）；block 无对应（宽度走 style）；选项带 icon → 并入 text（data 无 icon 字段，text 可传 ReactNode，用 <SvgIcon> 包 inline-flex <div>，见 §选项级图标） | [Button type=\"text\"] text prop（**string\\",
+      "ref": "components/Button.md",
+      "files": [
+        "src/views/disposal-panel/index.jsx",
+        "src/views/event-stream/event-card.jsx",
+        "src/views/event-stream/index.jsx",
+        "src/views/stream-control/index.jsx"
+      ]
+    },
+    {
+      "antd": "Modal",
+      "category": "A",
+      "eview": "DialogPro",
+      "importPath": "@cloudsop/eview-ui/DialogPro",
+      "keyDiffs": "[Modal] open→**isOpen**；**无 buttons prop——footer 自写**：children 底部排 <Button text=\"确定\" status=\"primary\" onClick={...}/> + 取消按钮，关闭自理（**onClose(event) 不自动关闭**，必须 setIsOpen(false)）；title→**customHeader**（ReactNode）；content→children；width/height→**size=[宽, 高]**（支持 rem，**建议偶数**）；**模态必须居中**（AUI 规范——不传 position）；destroyOnClose 默认 **true**（antd false——依赖保留 DOM 状态时显式 false）；minSize=[504,400]；focusOnClose/isNeedFocusOnOpen 聚焦管理；无最小化；resizable 默认 false 不建议开 | [Modal.confirm() 等静态] **受控形态**：type **必填** 7 枚举（highRisk/risk/error/info/warn/confirm/success）+ isOpen + **buttons={ok: {…ButtonProps}, cancel: {…}} 对象** + onClose 手动关 + children 优先于 content；**命令式**：MessageDialogPro.confirm(config) 等静态方法（≈ antd Modal.confirm，返回引用 update/destroy，destroyAll() 清场）；**函数式调用脱离 ConfigProvider context**（取不到 context/redux；3.1+ 必须传 version）——命令式弹窗优先受控形态；hasChecked 仅 risk/highRisk；autoFocusButton 默认 'ok'；keepTopPosition 尺寸变化保持顶部",
+      "ref": "components/DialogPro.md",
+      "files": [
+        "src/views/disposal-panel/index.jsx",
+        "src/views/event-stream/index.jsx"
+      ]
+    },
+    {
+      "antd": "message",
+      "category": "unknown",
+      "eview": null,
+      "importPath": null,
+      "keyDiffs": "未在本 skill 的组件映射（components/*.md 的「antd 迁移注意事项」+ handwrite-templates.md 索引）中找到，需人工评估（可能是低频组件，查 references/components/INDEX.md）",
+      "ref": null,
+      "files": [
+        "src/views/disposal-panel/index.jsx",
+        "src/views/event-stream/aggregate-card.jsx",
+        "src/views/event-stream/index.jsx",
+        "src/views/stream-control/index.jsx",
+        "src/views/top-nav/index.jsx"
+      ]
+    },
+    {
+      "antd": "Divider",
+      "category": "B",
+      "eview": "手写",
+      "importPath": null,
+      "keyDiffs": "**无页面级对应**（仅 Menu.Divider 是菜单内分割线）；手写 <div> + border",
+      "ref": "handwrite-templates.md",
+      "files": [
+        "src/views/event-detail/index.jsx",
+        "src/views/shield-params/index.jsx"
+      ]
+    },
+    {
+      "antd": "Pagination",
+      "category": "A",
+      "eview": "Paging",
+      "importPath": "@cloudsop/eview-ui/Paging",
+      "keyDiffs": "total→**recordCount（必须传）**；current→currentPage；pageSize/pageSizeOptions 同名；showTotal→recordCountDisp（string 替代展示）；onChange(page, pageSize)→**onPageChange(currentPage) + onPageSizeChange(pageSize) 分开两个**；hideConfig=['totalRecord','pageSize','gotoPage'] 隐藏分区；simple→type='simple'；**onPageChange 一旦设置即完全受控**（默认翻页行为被禁用——受控时必须接回调维护 currentPage）",
+      "ref": "components/Paging.md",
+      "files": [
+        "src/views/event-stream/index.jsx"
+      ]
+    },
+    {
+      "antd": "Segmented",
+      "category": "A",
+      "eview": "SelectCard",
+      "importPath": "@cloudsop/eview-ui/SelectCard",
+      "keyDiffs": "data=[{value, text}]；onChange(value, event)（首参即选中值）；defaultValue→初始 value state（**value=null 时取消所有选择**）；size→type（default/small，值域不同）；禁用是 **disable**（不是 disabled，拼写异常表）；仅适合 ≤7 项的单行展示（文档警告）；block 无对应（宽度走 style）；选项带 icon → 并入 text（data 无 icon 字段，text 可传 ReactNode，用 <SvgIcon> 包 inline-flex <div>，见 §选项级图标）",
+      "ref": "components/SelectCard.md",
+      "files": [
+        "src/views/stream-control/index.jsx"
+      ]
+    },
+    {
+      "antd": "Checkbox",
+      "category": "A",
+      "eview": "Checkbox",
+      "importPath": "@cloudsop/eview-ui/Checkbox",
+      "keyDiffs": "[Checkbox] label prop（= antd children）；**onChange(value, checked, event, additionalData) 四参**（首参是 value 不是 event）；indeterminate→halfChecked；labelPosition 默认 after（文本在右，与 antd 一致，勿改） | [Checkbox.Group] **data（不是 options）**，项 {value, text, checked?, disabled?, tipText?, fieldClassName?}；value[]；onChange(newValue[], oldValue[], event)；selectAll 是**对象** {text, checked, onChange}；rows 多行排布如 \"0:1 \\",
+      "ref": "components/Checkbox.md",
+      "files": [
+        "src/views/stream-control/index.jsx"
+      ]
+    },
+    {
+      "antd": "TimePicker",
+      "category": "A",
+      "eview": "TimePicker",
+      "importPath": "@cloudsop/eview-ui/TimePicker",
+      "keyDiffs": "**value→time 数字数组** [时, 分, 秒]（antd 是 dayjs 对象，**必须转数组**）；onChange(time: number[]) 回传数字数组；format 小写 'hh:mm:ss'/'hh:mm'/'mm:ss'；12 小时制 use12HrClock（不是 format 里写 a）；**无 RangePicker**（范围用 TimeRangeSelector——但标注在开发中，建议两个 TimePicker 手动组合）；label 类 props 已废弃；display prop 传入布尔值后将完全由 props 控制显隐（勿轻易传）",
+      "ref": "components/TimePicker.md",
+      "files": [
+        "src/views/stream-control/index.jsx"
+      ]
+    },
+    {
+      "antd": "Dropdown",
+      "category": "A",
+      "eview": "Dropdown",
+      "importPath": "@cloudsop/eview-ui/Dropdown",
+      "keyDiffs": "[Dropdown.Button] text + options=[{text, value, iconUrl?, disable?}] + onClick(value, event) | [Dropdown] **保留 overlay（ReactNode）/trigger（['click','hover','contextMenu'] 数组）/placement（12 值同名）**；antd v5 menu={{items}} 数组形态→**overlay={<Menu>…Menu.Item/SubMenu…</Menu>} children JSX**（见 Menu 行备选的 children 驱动）；antd v5 open→**visible**、onOpenChange→**onVisibleChange(visible)**；getPopupContainer 同名；mountOnBody（默认 false）；**不用 PopUpMenu（文档标注废弃）**",
+      "ref": "components/Dropdown.md",
+      "files": [
+        "src/views/top-nav/index.jsx"
+      ]
+    },
+    {
+      "antd": "Badge",
+      "category": "B",
+      "eview": "手写",
+      "importPath": null,
+      "keyDiffs": "**无对应**；见 [handwrite-templates.md](handwrite-templates.md) §4",
+      "ref": "handwrite-templates.md §4",
+      "files": [
+        "src/views/top-nav/index.jsx"
+      ]
+    },
+    {
+      "antd": "Menu",
+      "category": "A",
+      "eview": "Accordion",
+      "importPath": "@cloudsop/eview-ui/Accordion",
+      "keyDiffs": "[Menu（侧边导航，items 数组）] items→**data=[{title, value, icon?, children?}]**（label→title、key→value、icon 是 url 字符串——**保留 <Icon> shim 时 icon 字段不用**，图标走 customRender? 无——图标省略）；selectedKeys→**selectedValue（单 string）**；onClick({key})→**onClick(node)**（node 是 data 项原始对象，取 node.value）；openKeys→defaultOpenKeys；mode=\"inline\" 收起态→expanded/onExpand(flag)；enableMultiOpen（嵌套菜单多开，默认 false）；forceShowTip='title' 溢出提示；单层平铺菜单：data 无 children + enableExpand={false} | [Menu（需 checkbox 多选/精确同构）] **children 驱动**（Menu.Item/Menu.SubMenu/Menu.Divider，无 items prop——antd v5 items 数组必须转 JSX）；mode（**现只有 vertical 实现**）；**selectable 默认 false——必须显式 selectable={true}**（antd 默认可选中）；selectedKeys/openKeys/defaultOpenKeys/multiple 同名；onOpenChange→**onOpenKeysChange(openKeys)**；onClick/onSelect(event: ClickItemEvent)（event 包装，取 key 方式见下方事件行为表）；triggerSubMenuAction 默认 **'hover'**（antd 默认 click，行为差异见下方事件行为表）；selectable 只在 true 时 onSelect 有效",
+      "ref": "components/Accordion.md",
+      "files": [
+        "src/views/top-nav/index.jsx"
+      ]
+    },
+    {
+      "antd": "Icon（源调用点）",
+      "category": "P",
+      "eview": "SvgIcon（@/shared/SvgIcon）",
+      "importPath": "@/shared/SvgIcon",
+      "keyDiffs": "源 <Icon name=\"x\" size color/> 转换为 @/shared/SvgIcon：① prop 改名 name→src（<SvgIcon src={name} size={n} color={...}/>）；② interactiveProps 搬迁——读 iconCallSites[].tagText 逐 prop（onClick/title/aria-*/role/tabIndex/style/className/id/data-*）原样透传到 <SvgIcon>；③ ReactNode 型 icon prop 位（Menu.SubMenu.icon / Menu.MenuItem.icon / PopUpMenu.icon / 独立 <Icon> 调用点）直接传 <SvgIcon src={name} .../>；④ string 型 icon prop 位（leftIcon/rightIcon/icon/iconUrl/iconLeaf/options[].icon 等收图片路径/base64 的 prop）用 useIcon(name,{size,color?}) 主题响应式预载 base64 data URL（Button 彩色 status 传 color，primary→#fff 固定不翻转；其余/default 不传 color 自动跟随主题文本色翻转；<img>/background-image 是隔离文档、currentColor 无法继承宿主 color，不可不烘焙颜色）；⑤ type 默认 lined（可选 filled/lined-twotone/filled-twotone/round-bg/square-bg），color 经 transform 烘焙进 SVG；⑥ 禁 eview-ui/Icon、eview-ui/SvgIcon、eview-ui/svg-icons、eview-ui/IconButton、@/shared/Icon。方法见 components/Icon.md",
+      "ref": null,
+      "files": [
+        "src/components/metric-card/index.jsx",
+        "src/components/param-card/index.jsx",
+        "src/components/section-card/index.jsx",
+        "src/views/disposal-history/index.jsx",
+        "src/views/disposal-panel/index.jsx",
+        "src/views/event-detail/index.jsx",
+        "src/views/event-stream/aggregate-card.jsx",
+        "src/views/event-stream/event-card.jsx",
+        "src/views/event-stream/index.jsx",
+        "src/views/metrics-bar/index.jsx",
+        "src/views/stream-control/index.jsx",
+        "src/views/top-nav/index.jsx",
+        "index.page.html"
+      ]
+    },
+    {
+      "antd": "Chart",
+      "category": "A",
+      "eview": "Chart",
+      "importPath": "@nce/eview-react/Chart",
+      "keyDiffs": "ict-coder 手写 Chart 共享件迁移到 @nce/eview-react/Chart：① 删除手写共享件（assets/shared/chart.jsx, assets/shared/Chart.jsx），import 改 import Chart from \"@nce/eview-react/Chart\"；② 源 Chart 套壳在 setSimpleOption 前自动注入 { theme, a2ui: true } + watch <html>.dark 自动 re-render，改包导入后自动行为整体丢失——每个 <Chart option> 必须显式补 a2ui: true 与 theme（禁止残留 setSimpleOption(）；③ theme 从全局暗色派生：theme: isDark ? \"hdesign-dark\" : \"hdesign-light\"（isDark 来自 useApp()——context.jsx 的 AppProvider，步骤 3 已保留；禁止写静态字符串），推荐 const chartBase = { a2ui: true, theme: isDark ? \"hdesign-dark\" : \"hdesign-light\" } 聚合后展开进各 option；④ onChartRendered(chart) 的 chart 参数即底层 echarts 实例，直接 chart.on(\"click\",...) / chart.setOption(...)，禁止在回调内再调 chart.getEchartsInstance()（该方法只在组件 ref 上：chartRef.current.getEchartsInstance()）；⑤ name 指定图表类型（BarChart/LineChart/PieChart/GaugeChart 等），option 原样透传给 HUI Charts；⑥ 这里的 hdesign-dark/hdesign-light 是 HUI Charts 图表 option 主题名，与 ConfigProvider theme（evening/lightday）是两套主题系统，勿混用。方法见 components/Chart.md（硬约束 9 + 步骤 8 check-chart-options.cjs 机器验证）",
+      "ref": "components/Chart.md",
+      "files": [
+        "src/views/event-detail/index.jsx",
+        "src/views/shield-params/index.jsx"
+      ],
+      "sharedFilesToRemove": [
+        "assets/shared/chart.jsx",
+        "assets/shared/Chart.jsx"
+      ]
+    }
+  ],
+  "globalRefEui": {
+    "spellingAnomalies": [
+      {
+        "eview": "seprator",
+        "correct": "separator",
+        "component": "Crumbs（另有 sepratorStyle）"
+      },
+      {
+        "eview": "disable",
+        "correct": "disabled",
+        "component": "SelectCard、FileUpload、PopUpMenu 项、ButtonMenu options 项",
+        "note": "仅这些用 disable；Button/TextField/Select/Menu/Tag 等仍用 disabled，勿全局替换"
+      },
+      {
+        "eview": "placeHolder",
+        "correct": "placeholder",
+        "component": "FileUpload、BrowseButton"
+      },
+      {
+        "eview": "upLoadErrorMessage/upLoadSuccessMessage",
+        "correct": "uploadErrorMessage/…",
+        "component": "FileUpload"
+      },
+      {
+        "eview": "disposeTimeOut",
+        "correct": "disposeTimeout",
+        "component": "DivMessage"
+      },
+      {
+        "eview": "disabelCheckAssociated",
+        "correct": "disableCheckAssociated",
+        "component": "TablePro selection、Tree、TreeTable"
+      },
+      {
+        "eview": "enableMulitiExpand",
+        "correct": "enableMultiExpand",
+        "component": "Table"
+      },
+      {
+        "eview": "onRowExpend/expandedRow",
+        "correct": "onRowExpand/…",
+        "component": "Table"
+      },
+      {
+        "eview": "mutiSelectEnable",
+        "correct": "multiSelectEnable",
+        "component": "JList、TreeTable"
+      },
+      {
+        "eview": "enablHorzScroll",
+        "correct": "enableHorzScroll",
+        "component": "Select、InputSelect、Popup"
+      },
+      {
+        "eview": "minimizModalEnable",
+        "correct": "minimizeModalEnable",
+        "component": "Dialog"
+      }
+    ],
+    "antdToEviewRenames": [
+      {
+        "antd": "type(primary/danger)",
+        "eview": "status(primary/risk)",
+        "component": "Button"
+      },
+      {
+        "antd": "children 文字",
+        "eview": "text",
+        "component": "Button/TextButton/DivMessage/LabelField"
+      },
+      {
+        "antd": "Select",
+        "eview": "SelectPro（mode single/singleSearch/multiple/multiSearch；placeholder 同名保留——defaultLabel 是旧 Select 的，不用）",
+        "component": "SelectPro"
+      },
+      {
+        "antd": "checked",
+        "eview": "toggled",
+        "component": "Toggle"
+      },
+      {
+        "antd": "onChange",
+        "eview": "onToggle",
+        "component": "Toggle"
+      },
+      {
+        "antd": "count",
+        "eview": "starCount",
+        "component": "Rating"
+      },
+      {
+        "antd": "percent",
+        "eview": "current",
+        "component": "ProgressBar"
+      },
+      {
+        "antd": "title(tooltip 内容)",
+        "eview": "content",
+        "component": "Tooltip"
+      },
+      {
+        "antd": "picker",
+        "eview": "type",
+        "component": "DatePicker"
+      },
+      {
+        "antd": "value(dayjs)",
+        "eview": "time(数字数组[时,分,秒])",
+        "component": "TimePicker"
+      },
+      {
+        "antd": "current(下标)",
+        "eview": "currentStep(对应 data[].value)",
+        "component": "Wizards(Steps)"
+      },
+      {
+        "antd": "activeKey",
+        "eview": "selectedIndex(数字下标)",
+        "component": "Tab"
+      },
+      {
+        "antd": "items",
+        "eview": "data",
+        "component": "SelectCard/CheckboxGroup/RadioGroup/Wizards/Accordion"
+      },
+      {
+        "antd": "options 的 label",
+        "eview": "text",
+        "component": "SelectPro 系全部"
+      },
+      {
+        "antd": "dataSource",
+        "eview": "dataset",
+        "component": "TablePro(Table)"
+      },
+      {
+        "antd": "total",
+        "eview": "recordCount",
+        "component": "Paging"
+      },
+      {
+        "antd": "spinning",
+        "eview": "isOpen",
+        "component": "Loader"
+      },
+      {
+        "antd": "footer(ReactNode)",
+        "eview": "自写(children 底部排 Button——DialogPro 无 buttons prop)",
+        "component": "DialogPro(Modal)"
+      },
+      {
+        "antd": "open",
+        "eview": "isOpen(DialogPro) / visible(Drawer) / display(DivMessage)",
+        "component": "弹层系（不统一，查 visibilityProps）"
+      },
+      {
+        "antd": "destroyOnClose(默认false)",
+        "eview": "destroyOnClose(默认true)",
+        "component": "DialogPro/MessageDialogPro"
+      },
+      {
+        "antd": "indicator(size)",
+        "eview": "type(global/local/micro)",
+        "component": "Loader"
+      }
+    ],
+    "callbackSignatures": [
+      {
+        "component": "TextField/TextArea/HexField",
+        "signature": "onChange(value1, value2, event)",
+        "note": "新值/旧值/事件，首参是值"
+      },
+      {
+        "component": "SelectPro",
+        "signature": "onChange(value, options)",
+        "note": "两参；options 是选中项对象/数组（labelInValue 替代）。搜索模式 onInputChange 必填"
+      },
+      {
+        "component": "MultipleSelect",
+        "signature": "onChange(value[], changeValue[], event)"
+      },
+      {
+        "component": "InputSelect",
+        "signature": "onChange(value, oldValue)"
+      },
+      {
+        "component": "Checkbox",
+        "signature": "onChange(value, checked, event, additionalData)",
+        "note": "四参"
+      },
+      {
+        "component": "CheckboxGroup",
+        "signature": "onChange(newValue[], oldValue[], event)"
+      },
+      {
+        "component": "Radio",
+        "signature": "onChange(value, event)"
+      },
+      {
+        "component": "RadioGroup",
+        "signature": "onChange(value, oldValue, event)"
+      },
+      {
+        "component": "SelectCard",
+        "signature": "onChange(value, event)",
+        "note": "首参即选中值"
+      },
+      {
+        "component": "Toggle",
+        "signature": "onToggle(value)",
+        "note": "事件名也变了"
+      },
+      {
+        "component": "Spinner",
+        "signature": "onChange(value) 仅有效值；onError(value) 无效值；onBlur(value)——参数是值不是事件"
+      },
+      {
+        "component": "SearchInput",
+        "signature": "onSearch(value)",
+        "note": "值变化也触发，需防抖"
+      },
+      {
+        "component": "Rating",
+        "signature": "onClick(event, value)",
+        "note": "event 在前！且事件名是 onClick"
+      },
+      {
+        "component": "DatePicker",
+        "signature": "onChange(date, {moment, isDst, unix, utcTime})"
+      },
+      {
+        "component": "TimePicker",
+        "signature": "onChange(time: number[])"
+      },
+      {
+        "component": "IPInput",
+        "signature": "onChange(value, event)；IPAddress onChange(value) 单参"
+      },
+      {
+        "component": "CategorySearch",
+        "signature": "onSearch(category, value)；onClear(oldValue, newValue)——old 在前"
+      },
+      {
+        "component": "FileUpload",
+        "signature": "onChange(event, itemList)——event 在前；onReload({event, data})"
+      },
+      {
+        "component": "Table",
+        "signature": "onRowClick(row, e)；onRowRightClick(e, row)——右键事件在前；onColumnSort(sortColumn, sortType)"
+      },
+      {
+        "component": "TablePro",
+        "signature": "onChange(currentDataset, changeEvent)——分页/排序/筛选统一"
+      },
+      {
+        "component": "Tab",
+        "signature": "onClick(index, title, event)",
+        "note": "不是 onChange；index 是下标"
+      },
+      {
+        "component": "Panel",
+        "signature": "onExpand(selectedIndex, event)——下标"
+      },
+      {
+        "component": "Tree",
+        "signature": "onSelect(selectedKeys, node, event)；onCheck(checkedKeys, node)；onExpand 必须接"
+      },
+      {
+        "component": "Popup",
+        "signature": "onItemClick(item, e)——item 是数据项"
+      },
+      {
+        "component": "PopUpMenu",
+        "signature": "onClick({text, value, clickItem})"
+      },
+      {
+        "component": "ButtonMenu",
+        "signature": "onClick(value, event)"
+      },
+      {
+        "component": "Crumbs",
+        "signature": "onClick(url, event)——组件级非每项"
+      },
+      {
+        "component": "DialogPro/MessageDialogPro",
+        "signature": "onClose(event) 不自动关闭",
+        "note": "必须自己 setIsOpen(false)"
+      },
+      {
+        "component": "Drawer",
+        "signature": "onClose(event?: {type: ok/cancel/mask}) 不自动关闭"
+      },
+      {
+        "component": "Paging",
+        "signature": "onPageChange(currentPage)；onPageSizeChange(pageSize)",
+        "note": "antd onChange(page, pageSize) 拆两个"
+      }
+    ],
+    "visibilityProps": {
+      "isOpen": [
+        "DialogPro",
+        "MessageDialogPro",
+        "PopUpMenu(废弃)",
+        "Loader"
+      ],
+      "visible": [
+        "Drawer",
+        "Tooltip",
+        "Dropdown"
+      ],
+      "display": [
+        "Popup",
+        "DivMessage(默认 true)",
+        "LinkField(默认 true)"
+      ],
+      "iconDisplay": [
+        "HelpTip(默认 true)"
+      ],
+      "isShow": [
+        "Shade(默认 true)"
+      ],
+      "none": [
+        "PopConfirm(内部管理)",
+        "PageMessage",
+        "FormMessage(父级条件渲染)"
+      ],
+      "notes": "所有弹层 onClose 均不自动关闭；DialogPro/MessageDialogPro 的 destroyOnClose 默认 true（antd 默认 false）；Pro 优先：Select→SelectPro、Table→TablePro、Modal→DialogPro、Modal.confirm→MessageDialogPro、Form→FormPro，旧版导入即违规"
+    }
+  },
+  "importRewrites": [
+    {
+      "file": "app.jsx",
+      "addImports": [],
+      "deleteOnlyNames": [
+        "Empty"
+      ],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": false
+    },
+    {
+      "file": "src/views/event-stream/index.jsx",
+      "addImports": [
+        {
+          "eview": "Button",
+          "importPath": "@cloudsop/eview-ui/Button"
+        },
+        {
+          "eview": "Paging",
+          "importPath": "@cloudsop/eview-ui/Paging"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [
+        "Empty"
+      ],
+      "compoundFlags": [
+        {
+          "antd": "Modal",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        }
+      ],
+      "unknownNames": [
+        "message"
+      ],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/components/level-tag/index.jsx",
+      "addImports": [
+        {
+          "eview": "Tag",
+          "importPath": "@cloudsop/eview-ui/Tag"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": false
+    },
+    {
+      "file": "src/components/metric-card/index.jsx",
+      "addImports": [
+        {
+          "eview": "Tag",
+          "importPath": "@cloudsop/eview-ui/Tag"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/components/status-tag/index.jsx",
+      "addImports": [
+        {
+          "eview": "Tag",
+          "importPath": "@cloudsop/eview-ui/Tag"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": false
+    },
+    {
+      "file": "src/views/event-detail/index.jsx",
+      "addImports": [
+        {
+          "eview": "Tag",
+          "importPath": "@cloudsop/eview-ui/Tag"
+        },
+        {
+          "eview": "ProgressBar",
+          "importPath": "@cloudsop/eview-ui/ProgressBar"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        },
+        {
+          "eview": "Chart",
+          "importPath": "@nce/eview-react/Chart"
+        }
+      ],
+      "deleteOnlyNames": [
+        "Divider"
+      ],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/views/event-stream/aggregate-card.jsx",
+      "addImports": [
+        {
+          "eview": "Tag",
+          "importPath": "@cloudsop/eview-ui/Tag"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [
+        "message"
+      ],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/views/event-stream/event-card.jsx",
+      "addImports": [
+        {
+          "eview": "Tag",
+          "importPath": "@cloudsop/eview-ui/Tag"
+        },
+        {
+          "eview": "ProgressBar",
+          "importPath": "@cloudsop/eview-ui/ProgressBar"
+        },
+        {
+          "eview": "Button",
+          "importPath": "@cloudsop/eview-ui/Button"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/views/metrics-bar/index.jsx",
+      "addImports": [
+        {
+          "eview": "Tag",
+          "importPath": "@cloudsop/eview-ui/Tag"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/components/param-card/index.jsx",
+      "addImports": [
+        {
+          "eview": "ProgressBar",
+          "importPath": "@cloudsop/eview-ui/ProgressBar"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/views/disposal-history/index.jsx",
+      "addImports": [
+        {
+          "eview": "TimeLine",
+          "importPath": "@cloudsop/eview-ui/TimeLine"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/views/disposal-panel/index.jsx",
+      "addImports": [
+        {
+          "eview": "SelectPro",
+          "importPath": "@cloudsop/eview-ui/SelectPro"
+        },
+        {
+          "eview": "Toggle",
+          "importPath": "@cloudsop/eview-ui/Toggle"
+        },
+        {
+          "eview": "Button",
+          "importPath": "@cloudsop/eview-ui/Button"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [
+        {
+          "antd": "Radio",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        },
+        {
+          "antd": "DatePicker",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        },
+        {
+          "antd": "Input",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        },
+        {
+          "antd": "Modal",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        }
+      ],
+      "unknownNames": [
+        "message"
+      ],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/views/stream-control/index.jsx",
+      "addImports": [
+        {
+          "eview": "SelectPro",
+          "importPath": "@cloudsop/eview-ui/SelectPro"
+        },
+        {
+          "eview": "Toggle",
+          "importPath": "@cloudsop/eview-ui/Toggle"
+        },
+        {
+          "eview": "Button",
+          "importPath": "@cloudsop/eview-ui/Button"
+        },
+        {
+          "eview": "SelectCard",
+          "importPath": "@cloudsop/eview-ui/SelectCard"
+        },
+        {
+          "eview": "TimePicker",
+          "importPath": "@cloudsop/eview-ui/TimePicker"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [
+        {
+          "antd": "DatePicker",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        },
+        {
+          "antd": "Checkbox",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        }
+      ],
+      "unknownNames": [
+        "message"
+      ],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/views/top-nav/index.jsx",
+      "addImports": [
+        {
+          "eview": "SelectPro",
+          "importPath": "@cloudsop/eview-ui/SelectPro"
+        },
+        {
+          "eview": "Dropdown",
+          "importPath": "@cloudsop/eview-ui/Dropdown"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [
+        "Badge"
+      ],
+      "compoundFlags": [
+        {
+          "antd": "Input",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        },
+        {
+          "antd": "Menu",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        }
+      ],
+      "unknownNames": [
+        "message"
+      ],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/views/shield-params/index.jsx",
+      "addImports": [
+        {
+          "eview": "Chart",
+          "importPath": "@nce/eview-react/Chart"
+        }
+      ],
+      "deleteOnlyNames": [
+        "Divider"
+      ],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": false
+    },
+    {
+      "file": "src/components/section-card/index.jsx",
+      "addImports": [
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": true
+    },
+    {
+      "file": "index.page.html",
+      "addImports": [
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": true
+    }
+  ],
+  "i18nScenario": {
+    "scenario": "A",
+    "reactIntl": {
+      "used": false,
+      "files": []
+    },
+    "i18next": {
+      "used": false,
+      "files": []
+    },
+    "antdLocaleImports": [],
+    "antdLocaleFiles": [],
+    "businessLocaleFiles": [],
+    "hasDayjs": true,
+    "wired": true
+  }
+}

@@ -1,9 +1,0 @@
-{
-  "status": "PASS",
-  "round": 1,
-  "failures": [],
-  "checks": {
-    "relative-imports": "PASS"
-  },
-  "notes": "All source files moved, imports fixed, dark mode converted, i18n scenario A (no main.jsx changes needed)"
-}

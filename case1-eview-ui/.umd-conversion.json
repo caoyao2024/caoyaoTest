@@ -1,0 +1,2399 @@
+{
+  "skill": "umd-to-eview-ui",
+  "version": "1.0",
+  "sourceFile": "index.page.html",
+  "projectName": "case1-eview-ui",
+  "antdComponents": {
+    "ConfigProvider": [
+      "app.jsx"
+    ],
+    "Empty": [
+      "app.jsx",
+      "src/views/event-stream/index.jsx"
+    ],
+    "Tag": [
+      "src/components/level-tag/index.jsx",
+      "src/components/metric-card/index.jsx",
+      "src/components/status-tag/index.jsx",
+      "src/views/event-detail/index.jsx",
+      "src/views/event-stream/aggregate-card.jsx",
+      "src/views/event-stream/event-card.jsx",
+      "src/views/metrics-bar/index.jsx"
+    ],
+    "Progress": [
+      "src/components/param-card/index.jsx",
+      "src/views/event-detail/index.jsx",
+      "src/views/event-stream/event-card.jsx"
+    ],
+    "Timeline": [
+      "src/views/disposal-history/index.jsx"
+    ],
+    "Radio": [
+      "src/views/disposal-panel/index.jsx"
+    ],
+    "Select": [
+      "src/views/disposal-panel/index.jsx",
+      "src/views/stream-control/index.jsx",
+      "src/views/top-nav/index.jsx"
+    ],
+    "DatePicker": [
+      "src/views/disposal-panel/index.jsx",
+      "src/views/stream-control/index.jsx"
+    ],
+    "Input": [
+      "src/views/disposal-panel/index.jsx",
+      "src/views/top-nav/index.jsx"
+    ],
+    "Switch": [
+      "src/views/disposal-panel/index.jsx",
+      "src/views/stream-control/index.jsx"
+    ],
+    "Button": [
+      "src/views/disposal-panel/index.jsx",
+      "src/views/event-stream/event-card.jsx",
+      "src/views/event-stream/index.jsx",
+      "src/views/stream-control/index.jsx"
+    ],
+    "Modal": [
+      "src/views/disposal-panel/index.jsx",
+      "src/views/event-stream/index.jsx"
+    ],
+    "message": [
+      "src/views/disposal-panel/index.jsx",
+      "src/views/event-stream/aggregate-card.jsx",
+      "src/views/event-stream/index.jsx",
+      "src/views/stream-control/index.jsx",
+      "src/views/top-nav/index.jsx"
+    ],
+    "Divider": [
+      "src/views/event-detail/index.jsx",
+      "src/views/shield-params/index.jsx"
+    ],
+    "Pagination": [
+      "src/views/event-stream/index.jsx"
+    ],
+    "Segmented": [
+      "src/views/stream-control/index.jsx"
+    ],
+    "Checkbox": [
+      "src/views/stream-control/index.jsx"
+    ],
+    "TimePicker": [
+      "src/views/stream-control/index.jsx"
+    ],
+    "Dropdown": [
+      "src/views/top-nav/index.jsx"
+    ],
+    "Badge": [
+      "src/views/top-nav/index.jsx"
+    ],
+    "Menu": [
+      "src/views/top-nav/index.jsx"
+    ]
+  },
+  "antdIcons": [],
+  "iconCallSites": [
+    {
+      "file": "src/components/metric-card/index.jsx",
+      "line": 11,
+      "name": "icon",
+      "type": "dynamic",
+      "tagText": "<Icon name={icon} size=\"0.875rem\" "
+    },
+    {
+      "file": "src/components/param-card/index.jsx",
+      "line": 12,
+      "name": "icon",
+      "type": "dynamic",
+      "tagText": "<Icon name={icon} size=\"0.875rem\" "
+    },
+    {
+      "file": "src/components/section-card/index.jsx",
+      "line": 10,
+      "name": "icon",
+      "type": "dynamic",
+      "tagText": "<Icon name={icon} size=\"1rem\" "
+    },
+    {
+      "file": "src/views/disposal-history/index.jsx",
+      "line": 40,
+      "name": "clipboard-check",
+      "type": "literal",
+      "tagText": "<Icon name=\"clipboard-check\" size=\"1.5rem\" "
+    },
+    {
+      "file": "src/views/disposal-panel/index.jsx",
+      "line": 63,
+      "name": "circle-check",
+      "type": "literal",
+      "tagText": "<Icon name=\"circle-check\" size=\"0.875rem\" "
+    },
+    {
+      "file": "src/views/disposal-panel/index.jsx",
+      "line": 71,
+      "name": "hand",
+      "type": "literal",
+      "tagText": "<Icon name=\"hand\" size=\"1.5rem\" "
+    },
+    {
+      "file": "src/views/event-detail/index.jsx",
+      "line": 23,
+      "name": "mouse-pointer-click",
+      "type": "literal",
+      "tagText": "<Icon name=\"mouse-pointer-click\" size=\"1.5rem\" "
+    },
+    {
+      "file": "src/views/event-stream/aggregate-card.jsx",
+      "line": 27,
+      "name": "map-pin",
+      "type": "literal",
+      "tagText": "<Icon name=\"map-pin\" size=\"0.875rem\" "
+    },
+    {
+      "file": "src/views/event-stream/aggregate-card.jsx",
+      "line": 35,
+      "name": "type.icon",
+      "type": "dynamic",
+      "tagText": "<Icon name={type.icon} size=\"0.75rem\" "
+    },
+    {
+      "file": "src/views/event-stream/aggregate-card.jsx",
+      "line": 48,
+      "name": "expanded ? \"chevron-up\" : \"chevron-down\"",
+      "type": "dynamic",
+      "tagText": "<Icon name={expanded ? \"chevron-up\" : \"chevron-down\"} size=\"0.875rem\" "
+    },
+    {
+      "file": "src/views/event-stream/aggregate-card.jsx",
+      "line": 82,
+      "name": "circle-alert",
+      "type": "literal",
+      "tagText": "<Icon name=\"circle-alert\" size=\"0.75rem\" "
+    },
+    {
+      "file": "src/views/event-stream/event-card.jsx",
+      "line": 31,
+      "name": "clock",
+      "type": "literal",
+      "tagText": "<Icon name=\"clock\" size=\"0.875rem\" "
+    },
+    {
+      "file": "src/views/event-stream/event-card.jsx",
+      "line": 36,
+      "name": "type.icon",
+      "type": "dynamic",
+      "tagText": "<Icon name={type.icon} size=\"0.75rem\" "
+    },
+    {
+      "file": "src/views/event-stream/event-card.jsx",
+      "line": 69,
+      "name": "map-pin",
+      "type": "literal",
+      "tagText": "<Icon name=\"map-pin\" size=\"0.875rem\" "
+    },
+    {
+      "file": "src/views/event-stream/index.jsx",
+      "line": 34,
+      "name": "list",
+      "type": "literal",
+      "tagText": "<Icon name=\"list\" size=\"1rem\" "
+    },
+    {
+      "file": "src/views/metrics-bar/index.jsx",
+      "line": 14,
+      "name": "trending-up",
+      "type": "literal",
+      "tagText": "<Icon name=\"trending-up\" size=\"0.875rem\" "
+    },
+    {
+      "file": "src/views/metrics-bar/index.jsx",
+      "line": 19,
+      "name": "triangle-alert",
+      "type": "literal",
+      "tagText": "<Icon name=\"triangle-alert\" size=\"0.75rem\" "
+    },
+    {
+      "file": "src/views/stream-control/index.jsx",
+      "line": 82,
+      "name": "download",
+      "type": "literal",
+      "tagText": "<Icon name=\"download\" size=\"0.875rem\" "
+    },
+    {
+      "file": "src/views/stream-control/index.jsx",
+      "line": 85,
+      "name": "rotate-ccw",
+      "type": "literal",
+      "tagText": "<Icon name=\"rotate-ccw\" size=\"0.875rem\" "
+    },
+    {
+      "file": "src/views/top-nav/index.jsx",
+      "line": 31,
+      "name": "hard-hat",
+      "type": "literal",
+      "tagText": "<Icon name=\"hard-hat\" size=\"1.25rem\" color=\"#0067D1\" "
+    },
+    {
+      "file": "src/views/top-nav/index.jsx",
+      "line": 43,
+      "name": "search",
+      "type": "literal",
+      "tagText": "<Icon name={item.icon} size=\"0.875rem\" "
+    },
+    {
+      "file": "src/views/top-nav/index.jsx",
+      "line": 52,
+      "name": "search",
+      "type": "literal",
+      "tagText": "<Icon name=\"search\" size=\"0.875rem\" "
+    },
+    {
+      "file": "src/views/top-nav/index.jsx",
+      "line": 99,
+      "name": "bell",
+      "type": "literal",
+      "tagText": "<Icon name=\"bell\" size=\"1.25rem\" "
+    },
+    {
+      "file": "src/views/top-nav/index.jsx",
+      "line": 104,
+      "name": "user",
+      "type": "literal",
+      "tagText": "<Icon name={isDark ? \"sun\" : \"moon\"} size=\"1.25rem\" "
+    },
+    {
+      "file": "src/views/top-nav/index.jsx",
+      "line": 117,
+      "name": "user",
+      "type": "literal",
+      "tagText": "<Icon name=\"user\" size=\"1rem\" "
+    },
+    {
+      "file": "src/views/top-nav/index.jsx",
+      "line": 119,
+      "name": "chevron-down",
+      "type": "literal",
+      "tagText": "<Icon name=\"chevron-down\" size=\"0.875rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7148,
+      "name": "hard-hat",
+      "type": "literal",
+      "tagText": "<Icon name=\"hard-hat\" size=\"1.25rem\" color=\"#0067D1\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7160,
+      "name": "search",
+      "type": "literal",
+      "tagText": "<Icon name={item.icon} size=\"0.875rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7169,
+      "name": "search",
+      "type": "literal",
+      "tagText": "<Icon name=\"search\" size=\"0.875rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7216,
+      "name": "bell",
+      "type": "literal",
+      "tagText": "<Icon name=\"bell\" size=\"1.25rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7221,
+      "name": "user",
+      "type": "literal",
+      "tagText": "<Icon name={isDark ? \"sun\" : \"moon\"} size=\"1.25rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7234,
+      "name": "user",
+      "type": "literal",
+      "tagText": "<Icon name=\"user\" size=\"1rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7236,
+      "name": "chevron-down",
+      "type": "literal",
+      "tagText": "<Icon name=\"chevron-down\" size=\"0.875rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7260,
+      "name": "icon",
+      "type": "dynamic",
+      "tagText": "<Icon name={icon} size=\"0.875rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7432,
+      "name": "trending-up",
+      "type": "literal",
+      "tagText": "<Icon name=\"trending-up\" size=\"0.875rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7437,
+      "name": "triangle-alert",
+      "type": "literal",
+      "tagText": "<Icon name=\"triangle-alert\" size=\"0.75rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7581,
+      "name": "download",
+      "type": "literal",
+      "tagText": "<Icon name=\"download\" size=\"0.875rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7584,
+      "name": "rotate-ccw",
+      "type": "literal",
+      "tagText": "<Icon name=\"rotate-ccw\" size=\"0.875rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7661,
+      "name": "clock",
+      "type": "literal",
+      "tagText": "<Icon name=\"clock\" size=\"0.875rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7666,
+      "name": "type.icon",
+      "type": "dynamic",
+      "tagText": "<Icon name={type.icon} size=\"0.75rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7699,
+      "name": "map-pin",
+      "type": "literal",
+      "tagText": "<Icon name=\"map-pin\" size=\"0.875rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7754,
+      "name": "map-pin",
+      "type": "literal",
+      "tagText": "<Icon name=\"map-pin\" size=\"0.875rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7762,
+      "name": "type.icon",
+      "type": "dynamic",
+      "tagText": "<Icon name={type.icon} size=\"0.75rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7775,
+      "name": "expanded ? \"chevron-up\" : \"chevron-down\"",
+      "type": "dynamic",
+      "tagText": "<Icon name={expanded ? \"chevron-up\" : \"chevron-down\"} size=\"0.875rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7809,
+      "name": "circle-alert",
+      "type": "literal",
+      "tagText": "<Icon name=\"circle-alert\" size=\"0.75rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 7860,
+      "name": "list",
+      "type": "literal",
+      "tagText": "<Icon name=\"list\" size=\"1rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 8010,
+      "name": "icon",
+      "type": "dynamic",
+      "tagText": "<Icon name={icon} size=\"1rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 8050,
+      "name": "mouse-pointer-click",
+      "type": "literal",
+      "tagText": "<Icon name=\"mouse-pointer-click\" size=\"1.5rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 8194,
+      "name": "circle-check",
+      "type": "literal",
+      "tagText": "<Icon name=\"circle-check\" size=\"0.875rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 8202,
+      "name": "hand",
+      "type": "literal",
+      "tagText": "<Icon name=\"hand\" size=\"1.5rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 8341,
+      "name": "icon",
+      "type": "dynamic",
+      "tagText": "<Icon name={icon} size=\"0.875rem\" "
+    },
+    {
+      "file": "index.page.html",
+      "line": 9142,
+      "name": "clipboard-check",
+      "type": "literal",
+      "tagText": "<Icon name=\"clipboard-check\" size=\"1.5rem\" "
+    }
+  ],
+  "inputPropCallSites": [
+    {
+      "file": "src/components/level-tag/index.jsx",
+      "line": 8,
+      "component": "Tag",
+      "family": "Tag",
+      "hasStyle": false,
+      "styleSource": null,
+      "hasClassName": false,
+      "classNameValue": null
+    },
+    {
+      "file": "src/components/metric-card/index.jsx",
+      "line": 14,
+      "component": "Tag",
+      "family": "Tag",
+      "hasStyle": false,
+      "styleSource": null,
+      "hasClassName": false,
+      "classNameValue": null
+    },
+    {
+      "file": "src/components/status-tag/index.jsx",
+      "line": 8,
+      "component": "Tag",
+      "family": "Tag",
+      "hasStyle": false,
+      "styleSource": null,
+      "hasClassName": false,
+      "classNameValue": null
+    },
+    {
+      "file": "src/views/disposal-panel/index.jsx",
+      "line": 137,
+      "component": "Input.TextArea",
+      "family": "TextArea",
+      "hasStyle": false,
+      "styleSource": null,
+      "hasClassName": false,
+      "classNameValue": null
+    },
+    {
+      "file": "src/views/disposal-panel/index.jsx",
+      "line": 100,
+      "component": "Select",
+      "family": "Select",
+      "hasStyle": true,
+      "styleSource": "{ width: \"100%\"",
+      "hasClassName": false,
+      "classNameValue": null
+    },
+    {
+      "file": "src/views/disposal-panel/index.jsx",
+      "line": 118,
+      "component": "DatePicker",
+      "family": "DatePicker",
+      "hasStyle": true,
+      "styleSource": "{ width: \"100%\"",
+      "hasClassName": false,
+      "classNameValue": null
+    },
+    {
+      "file": "src/views/event-detail/index.jsx",
+      "line": 57,
+      "component": "Tag",
+      "family": "Tag",
+      "hasStyle": false,
+      "styleSource": null,
+      "hasClassName": false,
+      "classNameValue": null
+    },
+    {
+      "file": "src/views/event-stream/aggregate-card.jsx",
+      "line": 34,
+      "component": "Tag",
+      "family": "Tag",
+      "hasStyle": false,
+      "styleSource": null,
+      "hasClassName": true,
+      "classNameValue": "agg-type"
+    },
+    {
+      "file": "src/views/event-stream/event-card.jsx",
+      "line": 35,
+      "component": "Tag",
+      "family": "Tag",
+      "hasStyle": false,
+      "styleSource": null,
+      "hasClassName": true,
+      "classNameValue": "ec-type"
+    },
+    {
+      "file": "src/views/metrics-bar/index.jsx",
+      "line": 18,
+      "component": "Tag",
+      "family": "Tag",
+      "hasStyle": false,
+      "styleSource": null,
+      "hasClassName": true,
+      "classNameValue": "metrics-risk-tag"
+    },
+    {
+      "file": "src/views/stream-control/index.jsx",
+      "line": 70,
+      "component": "Select",
+      "family": "Select",
+      "hasStyle": true,
+      "styleSource": "{ width: \"8.5rem\"",
+      "hasClassName": false,
+      "classNameValue": null
+    },
+    {
+      "file": "src/views/stream-control/index.jsx",
+      "line": 43,
+      "component": "DatePicker",
+      "family": "DatePicker",
+      "hasStyle": false,
+      "styleSource": null,
+      "hasClassName": false,
+      "classNameValue": null
+    },
+    {
+      "file": "src/views/stream-control/index.jsx",
+      "line": 51,
+      "component": "TimePicker",
+      "family": "TimePicker",
+      "hasStyle": false,
+      "styleSource": null,
+      "hasClassName": false,
+      "classNameValue": null
+    },
+    {
+      "file": "src/views/stream-control/index.jsx",
+      "line": 60,
+      "component": "TimePicker",
+      "family": "TimePicker",
+      "hasStyle": false,
+      "styleSource": null,
+      "hasClassName": false,
+      "classNameValue": null
+    },
+    {
+      "file": "src/views/top-nav/index.jsx",
+      "line": 50,
+      "component": "Input",
+      "family": "TextField",
+      "hasStyle": true,
+      "styleSource": "{ width: \"15rem\"",
+      "hasClassName": false,
+      "classNameValue": null
+    },
+    {
+      "file": "src/views/top-nav/index.jsx",
+      "line": 58,
+      "component": "Select",
+      "family": "Select",
+      "hasStyle": true,
+      "styleSource": "{ width: \"8.25rem\"",
+      "hasClassName": false,
+      "classNameValue": null
+    },
+    {
+      "file": "src/views/top-nav/index.jsx",
+      "line": 65,
+      "component": "Select",
+      "family": "Select",
+      "hasStyle": true,
+      "styleSource": "{ width: \"10.5rem\"",
+      "hasClassName": false,
+      "classNameValue": null
+    }
+  ],
+  "ipInputCallSites": {
+    "sharedFiles": [
+      "assets/shared/ip-input.jsx"
+    ],
+    "imports": [],
+    "callSites": []
+  },
+  "chartCallSites": {
+    "sharedFiles": [
+      "assets/shared/chart.jsx",
+      "assets/shared/Chart.jsx"
+    ],
+    "imports": [],
+    "callSites": [
+      {
+        "file": "src/views/event-detail/index.jsx",
+        "line": 91,
+        "name": "LineChart",
+        "type": "literal"
+      },
+      {
+        "file": "src/views/shield-params/index.jsx",
+        "line": 59,
+        "name": "BarLineChart",
+        "type": "literal"
+      },
+      {
+        "file": "src/views/shield-params/index.jsx",
+        "line": 64,
+        "name": "CircleProcessChart",
+        "type": "literal"
+      }
+    ]
+  },
+  "uploadsAssets": {
+    "copied": [
+      "background.jpg",
+      "empty.svg",
+      "favicon.svg",
+      "icons.svg",
+      "image.jpg",
+      "loading.svg",
+      "user.png"
+    ],
+    "copiedCount": 7,
+    "pathRewrite": {
+      "from": "./assets/uploads/",
+      "to": "/uploads/"
+    }
+  },
+  "styles": {
+    "source": "assets/style",
+    "files": [
+      {
+        "from": "assets/style/base.css",
+        "to": "src/styles/base.css"
+      },
+      {
+        "from": "assets/style/light.css",
+        "to": "src/styles/light.css"
+      },
+      {
+        "from": "assets/style/theme.css",
+        "to": "src/styles/theme.css"
+      },
+      {
+        "from": "assets/style/dark.css",
+        "to": "src/styles/dark.css"
+      }
+    ],
+    "cssFiles": [
+      "src/styles/base.css",
+      "src/styles/light.css",
+      "src/styles/theme.css",
+      "src/styles/dark.css"
+    ]
+  },
+  "sourceCssTokens": {
+    "base.css": {
+      "--brand-05": "#E6F2FD",
+      "--brand-10": "#B8D9F9",
+      "--brand-20": "#8ABEF3",
+      "--brand-30": "#5CA2E9",
+      "--brand-40": "#2E86DE",
+      "--brand-50": "#0067D1",
+      "--brand-60": "#004EA8",
+      "--brand-70": "#003D83",
+      "--brand-80": "#002E6A",
+      "--brand-90": "#00214B",
+      "--gray-0": "#FFFFFF",
+      "--gray-05": "#F3F3F3",
+      "--gray-10": "#DFDFDF",
+      "--gray-20": "#C9C9C9",
+      "--gray-30": "#AEAEAE",
+      "--gray-40": "#939393",
+      "--gray-50": "#777777",
+      "--gray-60": "#595959",
+      "--gray-70": "#393939",
+      "--gray-80": "#2A2A2A",
+      "--gray-90": "#191919",
+      "--gray-100": "#000000",
+      "--red-05": "#FEE7E8",
+      "--red-10": "#FABDC1",
+      "--red-20": "#F59297",
+      "--red-30": "#EE696F",
+      "--red-40": "#E7434A",
+      "--red-50": "#E02128",
+      "--red-60": "#C7000B",
+      "--red-70": "#850F12",
+      "--red-80": "#59080A",
+      "--red-90": "#350305",
+      "--rose-05": "#FEE5F2",
+      "--rose-10": "#FCC3E0",
+      "--rose-20": "#F99AC7",
+      "--rose-30": "#F470AB",
+      "--rose-40": "#ED448A",
+      "--rose-50": "#E61866",
+      "--rose-60": "#C40054",
+      "--rose-70": "#811439",
+      "--rose-80": "#540D24",
+      "--rose-90": "#330614",
+      "--orange-05": "#FEF5E8",
+      "--orange-10": "#FDE2BD",
+      "--orange-20": "#FCCE92",
+      "--orange-30": "#F9B766",
+      "--orange-40": "#F69E39",
+      "--orange-50": "#F4840C",
+      "--orange-60": "#C76207",
+      "--orange-70": "#954304",
+      "--orange-80": "#642802",
+      "--orange-90": "#3D1601",
+      "--yellow-05": "#FEFCE0",
+      "--yellow-10": "#FEF8B8",
+      "--yellow-20": "#FEF08A",
+      "--yellow-30": "#FDE55C",
+      "--yellow-40": "#FCD72E",
+      "--yellow-50": "#FCC800",
+      "--yellow-60": "#D19F00",
+      "--yellow-70": "#9E7400",
+      "--yellow-80": "#614500",
+      "--yellow-90": "#2E1F00",
+      "--green-05": "#F2FBE9",
+      "--green-10": "#DFF4CC",
+      "--green-20": "#C6E9A8",
+      "--green-30": "#A8DB81",
+      "--green-40": "#87C859",
+      "--green-50": "#62B42E",
+      "--green-60": "#488E20",
+      "--green-70": "#316614",
+      "--green-80": "#1B3E0A",
+      "--green-90": "#0C2004",
+      "--mint-05": "#E7FBF2",
+      "--mint-10": "#BCF2DB",
+      "--mint-20": "#8FE5C2",
+      "--mint-30": "#63D5A8",
+      "--mint-40": "#36C18D",
+      "--mint-50": "#09AA71",
+      "--mint-60": "#058358",
+      "--mint-70": "#036142",
+      "--mint-80": "#02422E",
+      "--mint-90": "#00291D",
+      "--cyan-05": "#E8FCFD",
+      "--cyan-10": "#C9F6F9",
+      "--cyan-20": "#A4ECF1",
+      "--cyan-30": "#7DDFE7",
+      "--cyan-40": "#55CCD9",
+      "--cyan-50": "#2CB8C9",
+      "--cyan-60": "#1C94A4",
+      "--cyan-70": "#127180",
+      "--cyan-80": "#094C57",
+      "--cyan-90": "#04282F",
+      "--blue-05": "#EEF3FE",
+      "--blue-10": "#D0D8FD",
+      "--blue-20": "#B0BFFD",
+      "--blue-30": "#8CA3FA",
+      "--blue-40": "#668CF7",
+      "--blue-50": "#2070F3",
+      "--blue-60": "#1F55B5",
+      "--blue-70": "#1B3F86",
+      "--blue-80": "#112857",
+      "--blue-90": "#081635",
+      "--indigo-05": "#EEEEFE",
+      "--indigo-10": "#D5D3FD",
+      "--indigo-20": "#BFB9FA",
+      "--indigo-30": "#A89FF9",
+      "--indigo-40": "#8E81F4",
+      "--indigo-50": "#715AFB",
+      "--indigo-60": "#5531EB",
+      "--indigo-70": "#3F21B5",
+      "--indigo-80": "#281675",
+      "--indigo-90": "#160B48",
+      "--purple-05": "#F7EDFE",
+      "--purple-10": "#E8CFFE",
+      "--purple-20": "#D9B1FD",
+      "--purple-30": "#CB8EFB",
+      "--purple-40": "#BF68FA",
+      "--purple-50": "#B62BF7",
+      "--purple-60": "#8A21BC",
+      "--purple-70": "#651B8B",
+      "--purple-80": "#41125A",
+      "--purple-90": "#260937",
+      "--pink-05": "#FDE6FC",
+      "--pink-10": "#F9C5F6",
+      "--pink-20": "#F39DEC",
+      "--pink-30": "#EB74DF",
+      "--pink-40": "#E049CE",
+      "--pink-50": "#D41DBC",
+      "--pink-60": "#9F1C8D",
+      "--pink-70": "#751868",
+      "--pink-80": "#4C0F43",
+      "--pink-90": "#2E0728",
+      "--radius-none": "0",
+      "--radius-xs": "2px",
+      "--radius-base": "4px",
+      "--radius-md": "6px",
+      "--radius-lg": "8px",
+      "--radius-xl": "12px",
+      "--radius-full": "9999px",
+      "--font-family": "'HarmonyOS Sans', 'Microsoft YaHei', Arial, 'PingFang SC', 'San Francisco', sans-serif",
+      "--font-size-sm": "0.625rem",
+      "--font-size-base": "0.75rem",
+      "--font-size-md": "0.875rem",
+      "--font-size-lg": "1rem",
+      "--font-size-xl": "1.125rem",
+      "--font-size-2xl": "1.25rem",
+      "--font-size-3xl": "1.5rem",
+      "--font-size-4xl": "1.75rem",
+      "--font-size-5xl": "2.25rem",
+      "--font-size-6xl": "3rem",
+      "--font-size-7xl": "3.75rem",
+      "--font-size-8xl": "4.5rem",
+      "--line-height-xs": "1.25",
+      "--line-height-sm": "1.375",
+      "--line-height-base": "1.5",
+      "--line-height-md": "1.625",
+      "--line-height-lg": "1.8",
+      "--font-weight-light": "300",
+      "--font-weight-normal": "400",
+      "--font-weight-medium": "500",
+      "--font-weight-semibold": "600",
+      "--font-weight-bold": "700",
+      "--spacing-0": "0",
+      "--spacing-0-5": "0.125rem",
+      "--spacing-1": "0.25rem",
+      "--spacing-1-5": "0.375rem",
+      "--spacing-2": "0.5rem",
+      "--spacing-2-5": "0.625rem",
+      "--spacing-3": "0.75rem",
+      "--spacing-3-5": "0.875rem",
+      "--spacing-4": "1rem",
+      "--spacing-4-5": "1.125rem",
+      "--spacing-5": "1.25rem",
+      "--spacing-6": "1.5rem",
+      "--spacing-7": "1.75rem",
+      "--spacing-8": "2rem",
+      "--spacing-9": "2.25rem",
+      "--spacing-10": "2.5rem",
+      "--spacing-11": "2.75rem",
+      "--spacing-12": "3rem",
+      "--spacing-14": "3.5rem",
+      "--spacing-15": "3.75rem",
+      "--spacing-16": "4rem",
+      "--spacing-17": "4.25rem",
+      "--spacing-18": "4.5rem",
+      "--spacing-19": "4.75rem",
+      "--spacing-20": "5rem"
+    },
+    "light.css": {
+      "--color-brand": "var(--brand-50)",
+      "--color-brand-hover": "var(--brand-40)",
+      "--color-brand-focus": "var(--brand-50)",
+      "--color-brand-active": "var(--brand-60)",
+      "--color-brand-disabled": "var(--brand-20)",
+      "--color-text-primary": "var(--gray-90)",
+      "--color-text-secondary": "var(--gray-50)",
+      "--color-text-placeholder": "var(--gray-30)",
+      "--color-text-disabled": "var(--gray-20)",
+      "--color-text-inverse": "var(--gray-0)",
+      "--color-text-inverse-disabled": "var(--gray-0)",
+      "--color-text-on": "var(--brand-50)",
+      "--color-link": "var(--brand-50)",
+      "--color-link-hover": "var(--brand-40)",
+      "--color-link-active": "var(--brand-60)",
+      "--color-link-visited": "var(--indigo-50)",
+      "--color-link-disabled": "var(--brand-20)",
+      "--color-bg-1": "var(--gray-05)",
+      "--color-bg-2": "var(--gray-0)",
+      "--color-bg-3": "var(--gray-0)",
+      "--color-bg-4": "var(--gray-0)",
+      "--color-bg-5": "var(--gray-0)",
+      "--color-bg-6": "rgb(from var(--gray-20) r g b / 0.2)",
+      "--color-bg-mask": "rgb(from var(--gray-90) r g b / 0.3)",
+      "--color-fill-disabled": "var(--gray-10)",
+      "--color-hover": "rgb(from var(--gray-90) r g b / 0.05)",
+      "--color-fill-disabled-subtle": "rgb(from var(--gray-90) r g b / 0.05)",
+      "--color-fill": "rgb(from var(--gray-90) r g b / 0.05)",
+      "--color-select": "var(--brand-05)",
+      "--color-fill-subtle": "var(--gray-0)",
+      "--color-icon-primary": "var(--gray-90)",
+      "--color-icon-secondary": "var(--gray-50)",
+      "--color-icon-tertiary": "var(--gray-40)",
+      "--color-icon-placeholder": "var(--gray-30)",
+      "--color-icon-disabled": "var(--gray-20)",
+      "--color-icon-inverse": "var(--gray-0)",
+      "--color-icon-hover": "var(--brand-40)",
+      "--color-icon-focus": "var(--brand-50)",
+      "--color-icon-active": "var(--brand-60)",
+      "--color-border": "var(--gray-20)",
+      "--color-border-hover": "var(--gray-90)",
+      "--color-border-focus": "var(--brand-50)",
+      "--color-border-active": "var(--brand-10)",
+      "--color-border-disabled": "var(--gray-20)",
+      "--color-border-separator": "var(--gray-10)",
+      "--color-border-separator-sbutle": "var(--gray-05)",
+      "--color-error": "var(--red-50)",
+      "--color-error-hover": "var(--red-40)",
+      "--color-error-active": "var(--red-60)",
+      "--color-error-disabled": "var(--red-10)",
+      "--color-error-subtle": "var(--red-20)",
+      "--color-error-subtler": "var(--red-05)",
+      "--color-alert": "var(--orange-50)",
+      "--color-alert-hover": "var(--orange-40)",
+      "--color-alert-active": "var(--orange-60)",
+      "--color-alert-disabled": "var(--orange-10)",
+      "--color-alert-subtle": "var(--orange-20)",
+      "--color-alert-subtler": "var(--orange-05)",
+      "--color-warning": "var(--yellow-50)",
+      "--color-warning-hover": "var(--yellow-40)",
+      "--color-warning-active": "var(--yellow-60)",
+      "--color-warning-disabled": "var(--yellow-10)",
+      "--color-warning-bold": "var(--yellow-60)",
+      "--color-warning-subtle": "var(--yellow-20)",
+      "--color-warning-subtler": "var(--yellow-05)",
+      "--color-success": "var(--mint-50)",
+      "--color-success-hover": "var(--mint-40)",
+      "--color-success-active": "var(--mint-60)",
+      "--color-success-disabled": "var(--mint-10)",
+      "--color-success-subtle": "var(--mint-20)",
+      "--color-success-subtler": "var(--mint-05)",
+      "--color-info-primary": "var(--blue-50)",
+      "--color-info-primary-subtle": "var(--blue-30)",
+      "--color-info-primary-subtler": "var(--blue-05)",
+      "--color-info-secondary": "var(--blue-30)",
+      "--color-info-secondary-hover": "var(--blue-20)",
+      "--color-info-secondary-active": "var(--blue-40)",
+      "--color-info-secondary-disabled": "var(--blue-10)",
+      "--color-info-secondary-subtle": "var(--blue-05)",
+      "--color-none": "var(--gray-30)",
+      "--color-none-hover": "var(--gray-20)",
+      "--color-none-active": "var(--gray-40)",
+      "--color-none-disabled": "var(--gray-10)",
+      "--color-none-subtle": "var(--gray-05)",
+      "--color-chart-1": "var(--blue-50)",
+      "--color-chart-2": "var(--green-50)",
+      "--color-chart-3": "var(--indigo-50)",
+      "--color-chart-4": "var(--cyan-50)",
+      "--color-chart-5": "var(--orange-40)",
+      "--color-chart-6": "var(--brand-30)",
+      "--color-chart-7": "var(--purple-40)",
+      "--color-chart-8": "var(--rose-40)",
+      "--color-chart-9": "var(--indigo-20)",
+      "--color-chart-10": "var(--yellow-60)",
+      "--color-chart-11": "var(--brand-10)",
+      "--color-chart-12": "var(--green-60)",
+      "--color-chart-13": "var(--purple-20)",
+      "--color-chart-14": "var(--cyan-60)",
+      "--color-chart-15": "var(--orange-20)",
+      "--color-chart-16": "var(--rose-60)",
+      "--color-chart-17": "var(--cyan-20)",
+      "--color-chart-18": "var(--blue-60)",
+      "--color-chart-19": "var(--green-20)",
+      "--color-chart-20": "var(--indigo-70)",
+      "--color-chart-21": "var(--rose-10)",
+      "--color-chart-22": "var(--cyan-70)",
+      "--color-chart-23": "var(--yellow-20)",
+      "--color-chart-24": "var(--purple-70)",
+      "--color-chart-25": "var(--mint-20)",
+      "--color-scrollbar": "var(--gray-10)",
+      "--color-scrollbar-hover": "var(--gray-30)",
+      "--color-card-gray-disabled": "rgb(from var(--gray-30) r g b / 0.05)",
+      "--color-card-white-disabled": "rgb(from var(--gray-0) r g b / 0.5)",
+      "--color-sidenav-bg": "rgb(from var(--gray-05) r g b / 0.5)",
+      "--color-table-header": "rgb(from var(--gray-90) r g b / 0.05)",
+      "--color-table-zebra": "rgb(from var(--gray-40) r g b / 0.05)",
+      "--color-message-bg-info": "var(--blue-05)",
+      "--color-message-bg-success": "var(--mint-05)",
+      "--color-message-bg-warning": "var(--yellow-05)",
+      "--color-message-bg-alert": "var(--orange-05)",
+      "--color-message-bg-error": "var(--red-05)",
+      "--color-alert-urgent": "#F43146",
+      "--color-alert-primary": "#EC6F1A",
+      "--color-alert-secondary": "#EEBA18",
+      "--color-alert-success": "#2DA769",
+      "--color-alert-running": "#5990FD",
+      "--color-alert-none": "#939393",
+      "--color-table-1": "var(--brand-05)",
+      "--color-table-2": "var(--brand-10)",
+      "--color-table-sticky-1": "var(--brand-05)",
+      "--color-table-sticky-2": "var(--brand-10)",
+      "--color-table-sticky-bg": "var(--gray-0)",
+      "--color-table-sticky-header": "var(--gray-05)",
+      "--color-tag-text-purple": "var(--purple-60)",
+      "--color-tag-bg-purple": "rgb(from var(--purple-10) r g b / 0.6)",
+      "--color-tag-text-cyan": "var(--cyan-80)",
+      "--color-tag-bg-cyan": "rgb(from var(--cyan-60) r g b / 0.15)",
+      "--color-tag-text-rose": "var(--rose-60)",
+      "--color-tag-bg-rose": "var(--rose-05)",
+      "--color-tag-text-green": "var(--green-70)",
+      "--color-tag-bg-green": "var(--green-10)",
+      "--color-tag-text-pink": "var(--pink-60)",
+      "--color-tag-bg-pink": "var(--pink-05)",
+      "--color-tag-text-indigo": "var(--indigo-80)",
+      "--color-tag-bg-indigo": "rgb(from var(--indigo-10) r g b / 0.6)",
+      "--color-tag-text-none": "var(--gray-70)",
+      "--color-tag-bg-none": "rgb(from var(--gray-90) r g b / 0.05)",
+      "--color-tag-text-error": "var(--red-60)",
+      "--color-tag-bg-error": "var(--red-05)",
+      "--color-tag-text-alert": "var(--orange-70)",
+      "--color-tag-bg-alert": "var(--orange-10)",
+      "--color-tag-text-warning": "var(--yellow-80)",
+      "--color-tag-bg-warning": "rgb(from var(--yellow-30) r g b / 0.6)",
+      "--color-tag-text-success": "var(--mint-70)",
+      "--color-tag-bg-success": "rgb(from var(--mint-10) r g b / 0.6)",
+      "--color-tag-text-info": "var(--blue-60)",
+      "--color-tag-bg-info": "rgb(from var(--blue-10) r g b / 0.5)",
+      "--border": "var(--gray-20)",
+      "--border-light": "var(--gray-10)",
+      "--border-primary": "var(--brand-50)",
+      "--border-success": "var(--mint-20)",
+      "--border-warning": "var(--yellow-20)",
+      "--border-alert": "var(--orange-20)",
+      "--border-error": "var(--red-20)",
+      "--icon-primary": "var(--brand-50)",
+      "--icon-success": "var(--mint-50)",
+      "--icon-warning": "var(--yellow-50)",
+      "--icon-critical": "var(--orange-50)",
+      "--icon-alert": "var(--orange-50)",
+      "--icon-error": "var(--red-50)",
+      "--shadow-none": "none",
+      "--shadow-sm": "0 1px 6px rgba(0, 0, 0, 0.08)",
+      "--shadow-base": "0 4px 12px rgba(0, 0, 0, 0.16)",
+      "--shadow-md": "0 8px 24px rgba(0, 0, 0, 0.08)",
+      "--shadow-lg": "0 8px 24px rgba(0, 0, 0, 0.16)",
+      "--shadow-xl": "0 16px 48px rgba(0, 0, 0, 0.16)",
+      "--shadow-r-sm": "1px 0 6px 0 rgba(0, 0, 0, 0.08)",
+      "--shadow-t-sm": "0 -1px 6px rgba(0, 0, 0, 0.08)",
+      "--shadow-l-base": "-2px 0 12px 0 rgba(0, 0, 0, 0.08)",
+      "--shadow-l-md": "-2px 0 24px 0 rgba(0, 0, 0, 0.08)"
+    },
+    "theme.css": {
+      "--primary": "var(--color-brand)",
+      "--on-primary": "var(--color-text-inverse)",
+      "--primary-hover": "var(--color-brand-hover)",
+      "--primary-active": "var(--color-brand-active)",
+      "--primary-disabled": "var(--color-brand-disabled)",
+      "--primary-container": "var(--color-info-primary-subtler)",
+      "--on-primary-container": "var(--color-text-primary)",
+      "--primary-fixed": "var(--color-brand)",
+      "--primary-fixed-dim": "var(--color-brand-active)",
+      "--on-primary-fixed": "var(--color-text-inverse)",
+      "--on-primary-fixed-variant": "var(--color-text-inverse)",
+      "--surface": "var(--color-bg-1)",
+      "--surface-dim": "var(--color-bg-2)",
+      "--surface-bright": "var(--color-bg-2)",
+      "--on-surface": "var(--color-text-primary)",
+      "--surface-variant": "var(--color-bg-1)",
+      "--on-surface-variant": "var(--color-text-secondary)",
+      "--surface-container-lowest": "var(--color-bg-1)",
+      "--surface-container-low": "var(--color-bg-2)",
+      "--surface-container": "var(--color-bg-2)",
+      "--surface-container-high": "var(--color-bg-2)",
+      "--surface-container-highest": "var(--color-bg-2)",
+      "--inverse-surface": "var(--color-text-primary)",
+      "--inverse-on-surface": "var(--color-text-inverse)",
+      "--inverse-on-surface-variant": "var(--color-text-inverse-disabled)",
+      "--inverse-primary": "var(--color-brand)",
+      "--error": "var(--color-error)",
+      "--on-error": "var(--color-text-inverse)",
+      "--error-container": "var(--color-message-bg-error)",
+      "--on-error-container": "var(--color-text-primary)",
+      "--success": "var(--color-success)",
+      "--on-success": "var(--color-text-inverse)",
+      "--success-container": "var(--color-message-bg-success)",
+      "--on-success-container": "var(--color-text-primary)",
+      "--critical": "var(--color-alert)",
+      "--on-critical": "var(--color-text-inverse)",
+      "--critical-container": "var(--color-message-bg-alert)",
+      "--on-critical-container": "var(--color-text-primary)",
+      "--warning": "var(--color-warning)",
+      "--on-warning": "var(--color-text-inverse)",
+      "--warning-container": "var(--color-message-bg-warning)",
+      "--on-warning-container": "var(--color-text-primary)",
+      "--info": "var(--color-info-primary)",
+      "--on-info": "var(--color-text-inverse)",
+      "--info-container": "var(--color-message-bg-info)",
+      "--on-info-container": "var(--color-text-primary)",
+      "--text-placeholder": "var(--color-text-placeholder)",
+      "--text-disabled": "var(--color-text-disabled)",
+      "--text-inverse-disabled": "var(--color-text-inverse-disabled)",
+      "--interactive-link": "var(--color-link)",
+      "--interactive-link-hover": "var(--color-link-hover)",
+      "--interactive-link-active": "var(--color-link-active)",
+      "--interactive-link-visited": "var(--color-link-visited)",
+      "--interactive-link-disabled": "var(--color-link-disabled)",
+      "--scrim": "var(--color-bg-mask)",
+      "--outline": "var(--color-border)",
+      "--outline-variant": "var(--color-border-separator)",
+      "--divider": "var(--color-border-separator)",
+      "--focus-ring": "var(--color-border-focus)",
+      "--selected": "var(--color-border-focus)",
+      "--spacing-inline": "var(--spacing-2)",
+      "--spacing-stack": "var(--spacing-3)",
+      "--spacing-gutter": "var(--spacing-4)",
+      "--spacing-inset": "var(--spacing-6)",
+      "--spacing-section": "var(--spacing-4)",
+      "--spacing-page": "var(--spacing-8)",
+      "--shadow-card": "var(--shadow-sm)",
+      "--shadow-popover": "var(--shadow-lg)",
+      "--shadow-modal": "var(--shadow-xl)",
+      "--radius-badge": "var(--radius-base)",
+      "--radius-action": "var(--radius-base)",
+      "--radius-container": "var(--radius-lg)",
+      "--radius-overlay": "var(--radius-lg)",
+      "--border-width-thin": "1px",
+      "--border-width-thick": "2px",
+      "--outline-width-focus": "1px",
+      "--outline-offset-gap": "2px",
+      "--font-display-l": "var(--font-size-7xl)/var(--line-height-xs) var(--font-family)",
+      "--font-display-m": "var(--font-size-6xl)/var(--line-height-sm) var(--font-family)",
+      "--font-display-s": "var(--font-size-5xl)/var(--line-height-sm) var(--font-family)",
+      "--font-headline-l": "var(--font-size-2xl)/var(--line-height-sm) var(--font-family)",
+      "--font-headline-m": "var(--font-size-xl)/var(--line-height-sm) var(--font-family)",
+      "--font-headline-s": "var(--font-size-lg)/var(--line-height-base) var(--font-family)",
+      "--font-body-l": "var(--font-size-lg)/var(--line-height-base) var(--font-family)",
+      "--font-body-m": "var(--font-size-md)/var(--line-height-base) var(--font-family)",
+      "--font-body-s": "var(--font-size-base)/var(--line-height-md) var(--font-family)",
+      "--font-caption-m": "var(--font-size-base)/var(--line-height-md) var(--font-family)",
+      "--font-caption-s": "var(--font-size-sm)/var(--line-height-lg) var(--font-family)"
+    },
+    "dark.css": {
+      "--color-brand": "var(--brand-50)",
+      "--color-brand-hover": "var(--brand-40)",
+      "--color-brand-focus": "var(--brand-50)",
+      "--color-brand-active": "var(--brand-60)",
+      "--color-brand-disabled": "var(--brand-70)",
+      "--color-text-primary": "var(--gray-0)",
+      "--color-text-secondary": "var(--gray-20)",
+      "--color-text-placeholder": "var(--gray-40)",
+      "--color-text-disabled": "var(--gray-40)",
+      "--color-text-inverse": "var(--gray-0)",
+      "--color-text-inverse-disabled": "rgb(from var(--gray-05) r g b / 0.3)",
+      "--color-text-on": "var(--gray-0)",
+      "--color-link": "var(--brand-30)",
+      "--color-link-hover": "var(--brand-20)",
+      "--color-link-active": "var(--brand-40)",
+      "--color-link-visited": "var(--indigo-50)",
+      "--color-link-disabled": "var(--brand-60)",
+      "--color-bg-1": "var(--gray-100)",
+      "--color-bg-2": "var(--gray-90)",
+      "--color-bg-3": "var(--gray-80)",
+      "--color-bg-4": "var(--gray-70)",
+      "--color-bg-5": "rgb(from var(--gray-05) r g b / 0.1)",
+      "--color-bg-6": "rgb(from var(--gray-05) r g b / 0.1)",
+      "--color-bg-mask": "rgb(from var(--gray-0) r g b / 0.7)",
+      "--color-fill-disabled": "var(--gray-60)",
+      "--color-hover": "rgb(from var(--gray-05) r g b / 0.2)",
+      "--color-fill-disabled-subtle": "rgb(from var(--gray-05) r g b / 0.2)",
+      "--color-fill": "rgb(from var(--gray-05) r g b / 0.2)",
+      "--color-select": "rgb(from var(--brand-50) r g b / 0.4)",
+      "--color-fill-subtle": "rgb(from var(--gray-100) r g b / 0)",
+      "--color-icon-primary": "var(--gray-10)",
+      "--color-icon-secondary": "var(--gray-30)",
+      "--color-icon-tertiary": "var(--gray-50)",
+      "--color-icon-placeholder": "var(--gray-40)",
+      "--color-icon-disabled": "var(--gray-40)",
+      "--color-icon-inverse": "var(--gray-0)",
+      "--color-icon-hover": "var(--brand-20)",
+      "--color-icon-focus": "var(--brand-30)",
+      "--color-icon-active": "var(--brand-40)",
+      "--color-border": "var(--gray-50)",
+      "--color-border-hover": "var(--gray-05)",
+      "--color-border-focus": "var(--brand-40)",
+      "--color-border-active": "var(--brand-80)",
+      "--color-border-disabled": "var(--gray-60)",
+      "--color-border-separator": "rgb(from var(--gray-05) r g b / 0.15)",
+      "--color-border-separator-sbutle": "rgb(from var(--gray-05) r g b / 0.1)",
+      "--color-error": "var(--red-40)",
+      "--color-error-hover": "var(--red-30)",
+      "--color-error-active": "var(--red-50)",
+      "--color-error-disabled": "var(--red-80)",
+      "--color-error-subtle": "var(--red-60)",
+      "--color-error-subtler": "var(--red-80)",
+      "--color-alert": "var(--orange-50)",
+      "--color-alert-hover": "var(--orange-40)",
+      "--color-alert-active": "var(--orange-60)",
+      "--color-alert-disabled": "var(--orange-80)",
+      "--color-alert-subtle": "var(--orange-60)",
+      "--color-alert-subtler": "var(--orange-80)",
+      "--color-warning": "var(--yellow-40)",
+      "--color-warning-hover": "var(--yellow-30)",
+      "--color-warning-active": "var(--yellow-50)",
+      "--color-warning-disabled": "var(--yellow-80)",
+      "--color-warning-bold": "var(--yellow-60)",
+      "--color-warning-subtle": "var(--yellow-60)",
+      "--color-warning-subtler": "var(--yellow-80)",
+      "--color-success": "var(--mint-60)",
+      "--color-success-hover": "var(--mint-50)",
+      "--color-success-active": "var(--mint-60)",
+      "--color-success-disabled": "var(--mint-80)",
+      "--color-success-subtle": "var(--mint-60)",
+      "--color-success-subtler": "var(--mint-80)",
+      "--color-info-primary": "var(--blue-50)",
+      "--color-info-primary-subtle": "var(--blue-60)",
+      "--color-info-primary-subtler": "var(--blue-80)",
+      "--color-info-secondary": "var(--blue-60)",
+      "--color-info-secondary-hover": "var(--blue-40)",
+      "--color-info-secondary-active": "var(--blue-60)",
+      "--color-info-secondary-disabled": "var(--blue-80)",
+      "--color-info-secondary-subtle": "var(--blue-80)",
+      "--color-none": "var(--gray-60)",
+      "--color-none-hover": "rgb(from var(--gray-05) r g b / 0.2)",
+      "--color-none-active": "var(--gray-50)",
+      "--color-none-disabled": "var(--gray-90)",
+      "--color-none-subtle": "var(--gray-90)",
+      "--color-chart-1": "var(--blue-50)",
+      "--color-chart-2": "var(--green-50)",
+      "--color-chart-3": "var(--indigo-50)",
+      "--color-chart-4": "var(--cyan-50)",
+      "--color-chart-5": "var(--orange-40)",
+      "--color-chart-6": "var(--brand-30)",
+      "--color-chart-7": "var(--purple-60)",
+      "--color-chart-8": "var(--rose-60)",
+      "--color-chart-9": "var(--indigo-60)",
+      "--color-chart-10": "var(--yellow-60)",
+      "--color-chart-11": "var(--brand-60)",
+      "--color-chart-12": "var(--green-60)",
+      "--color-chart-13": "var(--purple-70)",
+      "--color-chart-14": "var(--cyan-60)",
+      "--color-chart-15": "var(--orange-70)",
+      "--color-chart-16": "var(--rose-60)",
+      "--color-chart-17": "var(--cyan-70)",
+      "--color-chart-18": "var(--blue-60)",
+      "--color-chart-19": "var(--green-70)",
+      "--color-chart-20": "var(--indigo-70)",
+      "--color-chart-21": "var(--rose-70)",
+      "--color-chart-22": "var(--cyan-30)",
+      "--color-chart-23": "var(--yellow-70)",
+      "--color-chart-24": "var(--purple-50)",
+      "--color-chart-25": "var(--mint-70)",
+      "--color-scrollbar": "var(--gray-60)",
+      "--color-scrollbar-hover": "var(--gray-40)",
+      "--color-card-gray-disabled": "rgb(from var(--gray-40) r g b / 0.05)",
+      "--color-card-white-disabled": "rgb(from var(--gray-40) r g b / 0.1)",
+      "--color-sidenav-bg": "var(--gray-70)",
+      "--color-table-header": "rgb(from var(--gray-05) r g b / 0.1)",
+      "--color-table-zebra": "rgb(from var(--gray-50) r g b / 0.15)",
+      "--color-message-bg-info": "rgb(from var(--blue-50) r g b / 0.15)",
+      "--color-message-bg-success": "rgb(from var(--mint-60) r g b / 0.15)",
+      "--color-message-bg-warning": "rgb(from var(--yellow-40) r g b / 0.15)",
+      "--color-message-bg-alert": "rgb(from var(--orange-50) r g b / 0.15)",
+      "--color-message-bg-error": "rgb(from var(--red-40) r g b / 0.15)",
+      "--color-alert-urgent": "#F43146",
+      "--color-alert-primary": "#EC6F1A",
+      "--color-alert-secondary": "#EEBA18",
+      "--color-alert-success": "#0D9458",
+      "--color-alert-running": "#5990FD",
+      "--color-alert-none": "#818181",
+      "--color-table-1": "rgb(from var(--brand-50) r g b / 0.2)",
+      "--color-table-2": "rgb(from var(--brand-50) r g b / 0.4)",
+      "--color-table-sticky-1": "var(--brand-80)",
+      "--color-table-sticky-2": "var(--brand-70)",
+      "--color-table-sticky-bg": "var(--gray-70)",
+      "--color-table-sticky-header": "var(--gray-70)",
+      "--color-tag-text-purple": "var(--purple-30)",
+      "--color-tag-bg-purple": "rgb(from var(--purple-30) r g b / 0.15)",
+      "--color-tag-text-cyan": "var(--cyan-40)",
+      "--color-tag-bg-cyan": "rgb(from var(--cyan-50) r g b / 0.15)",
+      "--color-tag-text-rose": "var(--rose-30)",
+      "--color-tag-bg-rose": "rgb(from var(--rose-30) r g b / 0.15)",
+      "--color-tag-text-green": "var(--green-50)",
+      "--color-tag-bg-green": "rgb(from var(--green-40) r g b / 0.15)",
+      "--color-tag-text-pink": "var(--pink-30)",
+      "--color-tag-bg-pink": "rgb(from var(--pink-30) r g b / 0.15)",
+      "--color-tag-text-indigo": "var(--indigo-30)",
+      "--color-tag-bg-indigo": "rgb(from var(--indigo-30) r g b / 0.15)",
+      "--color-tag-text-none": "var(--gray-30)",
+      "--color-tag-bg-none": "rgb(from var(--gray-30) r g b / 0.15)",
+      "--color-tag-text-error": "var(--red-40)",
+      "--color-tag-bg-error": "rgb(from var(--red-30) r g b / 0.15)",
+      "--color-tag-text-alert": "var(--orange-40)",
+      "--color-tag-bg-alert": "rgb(from var(--orange-50) r g b / 0.15)",
+      "--color-tag-text-warning": "var(--yellow-50)",
+      "--color-tag-bg-warning": "rgb(from var(--yellow-30) r g b / 0.15)",
+      "--color-tag-text-success": "var(--mint-40)",
+      "--color-tag-bg-success": "rgb(from var(--mint-50) r g b / 0.15)",
+      "--color-tag-text-info": "var(--blue-30)",
+      "--color-tag-bg-info": "rgb(from var(--blue-40) r g b / 0.15)",
+      "--border": "var(--gray-50)",
+      "--border-light": "rgb(from var(--gray-05) r g b / 0.15)",
+      "--border-primary": "var(--brand-30)",
+      "--border-success": "var(--mint-20)",
+      "--border-warning": "var(--yellow-20)",
+      "--border-alert": "var(--orange-20)",
+      "--border-error": "var(--red-20)",
+      "--icon-primary": "var(--brand-30)",
+      "--icon-success": "var(--mint-30)",
+      "--icon-warning": "var(--yellow-30)",
+      "--icon-critical": "var(--orange-30)",
+      "--icon-alert": "var(--orange-30)",
+      "--icon-error": "var(--red-30)",
+      "--shadow-none": "none",
+      "--shadow-sm": "0 1px 6px rgba(0, 0, 0, 0.5)",
+      "--shadow-base": "0 4px 12px rgba(0, 0, 0, 0.5)",
+      "--shadow-md": "0 8px 24px rgba(0, 0, 0, 0.5)",
+      "--shadow-lg": "0 8px 24px rgba(0, 0, 0, 0.5)",
+      "--shadow-xl": "0 16px 48px rgba(0, 0, 0, 0.5)",
+      "--shadow-r-sm": "1px 0 6px 0 rgba(0, 0, 0, 0.5)",
+      "--shadow-t-sm": "0 -1px 6px rgba(0, 0, 0, 0.5)",
+      "--shadow-l-base": "-2px 0 12px 0 rgba(0, 0, 0, 0.5)",
+      "--shadow-l-md": "-2px 0 24px 0 rgba(0, 0, 0, 0.5)"
+    }
+  },
+  "sourceCssColors": {},
+  "srcFiles": [
+    "app.css",
+    "app.jsx",
+    "src/components/level-tag/index.jsx",
+    "src/components/metric-card/index.css",
+    "src/components/metric-card/index.jsx",
+    "src/components/param-card/index.css",
+    "src/components/param-card/index.jsx",
+    "src/components/section-card/index.css",
+    "src/components/section-card/index.jsx",
+    "src/components/status-tag/index.jsx",
+    "src/constants/stream-meta.js",
+    "src/context.jsx",
+    "src/hooks/use-event-stream.js",
+    "src/mock/events.js",
+    "src/mock/tunnel.js",
+    "src/utils/stream.js",
+    "src/views/disposal-history/index.css",
+    "src/views/disposal-history/index.jsx",
+    "src/views/disposal-panel/index.css",
+    "src/views/disposal-panel/index.jsx",
+    "src/views/event-detail/index.css",
+    "src/views/event-detail/index.jsx",
+    "src/views/event-stream/aggregate-card.jsx",
+    "src/views/event-stream/event-card.jsx",
+    "src/views/event-stream/index.css",
+    "src/views/event-stream/index.jsx",
+    "src/views/metrics-bar/index.css",
+    "src/views/metrics-bar/index.jsx",
+    "src/views/shield-params/index.css",
+    "src/views/shield-params/index.jsx",
+    "src/views/stream-control/index.css",
+    "src/views/stream-control/index.jsx",
+    "src/views/top-nav/index.css",
+    "src/views/top-nav/index.jsx"
+  ],
+  "darkMode": {
+    "method": "html .dark (custom tokens) + ConfigProvider theme (component lib, version=aui3-1, tested; antd darkAlgorithm removed in step 3)",
+    "darkClass": ".dark on <html>"
+  },
+  "i18nScenario": {
+    "scenario": "A",
+    "reactIntl": {
+      "used": false,
+      "files": []
+    },
+    "i18next": {
+      "used": false,
+      "files": []
+    },
+    "antdLocaleImports": [],
+    "antdLocaleFiles": [],
+    "businessLocaleFiles": [],
+    "hasDayjs": true,
+    "wired": true
+  },
+  "verification": {
+    "relativeImports": "PASS"
+  },
+  "notes": "",
+  "migrationPlanEui": [
+    {
+      "antd": "Empty",
+      "category": "B",
+      "eview": "手写",
+      "importPath": null,
+      "keyDiffs": "**无对应**；见 [handwrite-templates.md](handwrite-templates.md) §5",
+      "ref": "handwrite-templates.md §5",
+      "files": [
+        "app.jsx",
+        "src/views/event-stream/index.jsx"
+      ]
+    },
+    {
+      "antd": "Tag",
+      "category": "A",
+      "eview": "Tag",
+      "importPath": "@cloudsop/eview-ui/Tag",
+      "keyDiffs": "type=\"message\"/\"dot\"/\"status\"（antd 无此分型，默认 message）；color 枚举 default/primary/success/warning/danger/caution + hex（**仅 status/dot 类型生效**）；closable→message 型有 onClose(e)；**disabled（仅 message 型）**；**仅 ICT 3.1 风格**；CheckableTag→selected prop + onClick",
+      "ref": "components/Tag.md",
+      "files": [
+        "src/components/level-tag/index.jsx",
+        "src/components/metric-card/index.jsx",
+        "src/components/status-tag/index.jsx",
+        "src/views/event-detail/index.jsx",
+        "src/views/event-stream/aggregate-card.jsx",
+        "src/views/event-stream/event-card.jsx",
+        "src/views/metrics-bar/index.jsx"
+      ]
+    },
+    {
+      "antd": "Progress",
+      "category": "A",
+      "eview": "ProgressBar",
+      "importPath": "@cloudsop/eview-ui/ProgressBar",
+      "keyDiffs": "percent→**current**；max 默认 100；showInfo→format=\"percent\"（或 \"steps\" 步骤型）；strokeColor→barStyle；size 无对应；formatter(value, precision, format) => string",
+      "ref": "components/ProgressBar.md",
+      "files": [
+        "src/components/param-card/index.jsx",
+        "src/views/event-detail/index.jsx",
+        "src/views/event-stream/event-card.jsx"
+      ]
+    },
+    {
+      "antd": "Timeline",
+      "category": "A",
+      "eview": "TimeLine",
+      "importPath": "@cloudsop/eview-ui/TimeLine",
+      "keyDiffs": "**导出名大写 L（TimeLine 不是 Timeline）**；items→**data=[{title, date, icon?, iconType?, content}]**；iconType: 'success'/'error'/'default'（= antd color 三态）；dot→icon（url）；自定义内容 render(content)（**data 项级 render 函数**）；**第一条数据的 iconType 是内置固定的不受控制**（文档警告）",
+      "ref": "components/TimeLine.md",
+      "files": [
+        "src/views/disposal-history/index.jsx"
+      ]
+    },
+    {
+      "antd": "Radio",
+      "category": "A",
+      "eview": "Radio",
+      "importPath": "@cloudsop/eview-ui/Radio",
+      "keyDiffs": "[Radio] label prop（= children）；onChange(value, event)（首参是值）；labelPosition 默认 after | [Radio.Group] **data=[{value, text}]**（不是 options）；onChange(value, oldValue, event)（带 oldValue）；无 buttonStyle（Radio.Button 场景转 SelectCard）；无 optionType | [Radio.Button / Segmented] data=[{value, text}]；onChange(value, event)（首参即选中值）；defaultValue→初始 value state（**value=null 时取消所有选择**）；size→type（default/small，值域不同）；禁用是 **disable**（不是 disabled，拼写异常表）；仅适合 ≤7 项的单行展示（文档警告）；block 无对应（宽度走 style）；选项带 icon → 并入 text（data 无 icon 字段，text 可传 ReactNode，用 <SvgIcon> 包 inline-flex <div>，见 §选项级图标）",
+      "ref": "components/Radio.md",
+      "files": [
+        "src/views/disposal-panel/index.jsx"
+      ]
+    },
+    {
+      "antd": "Select",
+      "category": "A",
+      "eview": "SelectPro",
+      "importPath": "@cloudsop/eview-ui/SelectPro",
+      "keyDiffs": "[Select mode=\"multiple\"] 删 mode；options=[{text, value}]；value 数组；**onChange(value[], changeValue, event)**；placeholder 同名保留；searchable（= showSearch）；selectAll；getValue()；性能：options ≤500（也可用 SelectPro mode='multiple'，本表主映射 MultipleSelect） | [Select] **受控组件**（value 唯一数据源）；基础下拉 mode='single'（默认可省）；options 项 label→**text**（{text, value, disabled?}）；**placeholder 同名保留**；**onChange(value, options) 两参**（options 是选中项对象/数组——antd labelInValue 的替代）；defaultValue 仅 mount 生效一次——antd defaultValue 转**初始 value state** 更稳（**必须设默认选中值**，无默认时取 options[0].value）；notFoundContent→emptyOptionsMsg；无 allowClear；性能：options ≤500、isVirtualScroll ≤1W 条 | [Select showSearch] 同上 + **onInputChange(value, e) 搜索时必填**（antd onSearch 逻辑迁入）；搜索过滤后仍只能选列表项；输入值可作选中值的场景（AutoComplete）用 InputSelect | [Select（option 含图标 / 节点内容）] SelectPro **无 option 级图标 prop**——antd optionRender 或 antd option[].icon 存在 时，**用 options[].node（ReactNode）承载，不要塞进 text**（text 是 string，放节点不渲染/报错）；text 仍需设**纯字符串**作选中后 Select 框显示值（取 label 文字部分，无文字用 value 兜底）；选中后框里只显 text 不显 node——若业务需选中态也带图标，外层包一层或放弃",
+      "ref": "components/SelectPro.md",
+      "files": [
+        "src/views/disposal-panel/index.jsx",
+        "src/views/stream-control/index.jsx",
+        "src/views/top-nav/index.jsx"
+      ]
+    },
+    {
+      "antd": "DatePicker",
+      "category": "A",
+      "eview": "DatePicker",
+      "importPath": "@cloudsop/eview-ui/DatePicker",
+      "keyDiffs": "[DatePicker] picker→**type**（date/datetime/year/month/week）；value 接受 Date/string/number；placeholder 同名；**disabledDate 回调→range=[start, end] 值数组**（静态范围，动态禁用逻辑需业务前置过滤）；format 支持数组（多格式匹配、展示第一个）；showTime→type=\"datetime\"（可选 ampm）；rules=[{validator, message, required}]；**无 getValue()**（新版用 value+onChange 维护）；ref：focus/blur/validate/clearValidation/hideValidateTips | [DatePicker.RangePicker] import DatePicker from 'eview-ui/DatePicker'; const { RangePicker } = DatePicker;；value=[Date, Date] 数组；placeholder=['开始日期','结束日期'] 数组；可选范围同用 range；separator 设置分隔符；format 仅支持 string（不支持数组）；onChange(date[], detail[]) 两个参数；**JSX 标签 <DatePicker.RangePicker> 改为 <RangePicker>**（成员访问形式改解构变量）",
+      "ref": "components/DatePicker.md",
+      "files": [
+        "src/views/disposal-panel/index.jsx",
+        "src/views/stream-control/index.jsx"
+      ]
+    },
+    {
+      "antd": "Input",
+      "category": "A",
+      "eview": "TextField",
+      "importPath": "@cloudsop/eview-ui/TextField",
+      "keyDiffs": "[Input.Search] **onSearch(value) 触发时机比 antd 宽**——点图标/回车/**文本值变化时均触发**，必须加防抖或只在回车分支处理；onChange(value)（仅值）；onClear(value)；maxLength→**maxLengthInput**；下拉建议 popItems=[{text,value}] 与 onSuggest **互斥不能同设**；labelPosition=\"after\" 布局文档明言不正确，勿用 | [Input.TextArea] onChange(value1, value2, event)；maxLength 自带右下角计数（替代 showCount）；无 autoSize（用 rows/cols）；无 allowClear | [Input] placeholder 同名保留；**onChange(value1, value2, event)**（新值/旧值/事件，**首参是值**）；无 prefix/suffix/addonBefore/addonAfter（手写外层 div 组合）；type 仅 text/password（数字输入用 format=\"number\"）；validator(value, id, type) => {result, message}；无 size/defaultValue（默认值转初始 value state）；ref：getValue()/validate()/focus() | [Input.Password] 加 autoComplete=\"off\"（文档警告 BM 场景必传）",
+      "ref": "components/TextField.md",
+      "files": [
+        "src/views/disposal-panel/index.jsx",
+        "src/views/top-nav/index.jsx"
+      ]
+    },
+    {
+      "antd": "Switch",
+      "category": "A",
+      "eview": "Toggle",
+      "importPath": "@cloudsop/eview-ui/Toggle",
+      "keyDiffs": "checked→**toggled**；onChange→**onToggle(value)**；data=[关值, 开值]（值集合，顺序=关闭/开启）；disabled 正确拼写保留；无 loading/size；文档推荐设置 data 默认值",
+      "ref": "components/Toggle.md",
+      "files": [
+        "src/views/disposal-panel/index.jsx",
+        "src/views/stream-control/index.jsx"
+      ]
+    },
+    {
+      "antd": "Button",
+      "category": "A",
+      "eview": "Button",
+      "importPath": "@cloudsop/eview-ui/Button",
+      "keyDiffs": "[Button（纯文字）] 文字用 text prop（**string\\ | [Button icon={<Icon/>}（带图标）] leftIcon/rightIcon 收 **string**（图标路径 / base64 data URL）——用 useIcon(name,{size,color?}) 主题响应式预载（见 [Icon.md](./Icon.md)）传入：**彩色 status（primary/risk 等）传 color**（primary→'#fff'，固定不翻转）；**default 不传 color**，跟随主题翻转。leftIconProps.{leftHoverIcon,leftDisabledIcon}、rightIconProps.* 同理（hover/disabled 色按需各取一份 useIcon）。源 <Icon name> 不要塞进 leftIcon/rightIcon（ReactNode，不渲染） | [Button.Group] **data 数组驱动**：data=[{text, onClick, ...Button props}]（不是 children） | [Dropdown.Button] text + options=[{text, value, iconUrl?, disable?}] + onClick(value, event) | [Radio.Button / Segmented] data=[{value, text}]；onChange(value, event)（首参即选中值）；defaultValue→初始 value state（**value=null 时取消所有选择**）；size→type（default/small，值域不同）；禁用是 **disable**（不是 disabled，拼写异常表）；仅适合 ≤7 项的单行展示（文档警告）；block 无对应（宽度走 style）；选项带 icon → 并入 text（data 无 icon 字段，text 可传 ReactNode，用 <SvgIcon> 包 inline-flex <div>，见 §选项级图标） | [Button type=\"text\"] text prop（**string\\",
+      "ref": "components/Button.md",
+      "files": [
+        "src/views/disposal-panel/index.jsx",
+        "src/views/event-stream/event-card.jsx",
+        "src/views/event-stream/index.jsx",
+        "src/views/stream-control/index.jsx"
+      ]
+    },
+    {
+      "antd": "Modal",
+      "category": "A",
+      "eview": "DialogPro",
+      "importPath": "@cloudsop/eview-ui/DialogPro",
+      "keyDiffs": "[Modal] open→**isOpen**；**无 buttons prop——footer 自写**：children 底部排 <Button text=\"确定\" status=\"primary\" onClick={...}/> + 取消按钮，关闭自理（**onClose(event) 不自动关闭**，必须 setIsOpen(false)）；title→**customHeader**（ReactNode）；content→children；width/height→**size=[宽, 高]**（支持 rem，**建议偶数**）；**模态必须居中**（AUI 规范——不传 position）；destroyOnClose 默认 **true**（antd false——依赖保留 DOM 状态时显式 false）；minSize=[504,400]；focusOnClose/isNeedFocusOnOpen 聚焦管理；无最小化；resizable 默认 false 不建议开 | [Modal.confirm() 等静态] **受控形态**：type **必填** 7 枚举（highRisk/risk/error/info/warn/confirm/success）+ isOpen + **buttons={ok: {…ButtonProps}, cancel: {…}} 对象** + onClose 手动关 + children 优先于 content；**命令式**：MessageDialogPro.confirm(config) 等静态方法（≈ antd Modal.confirm，返回引用 update/destroy，destroyAll() 清场）；**函数式调用脱离 ConfigProvider context**（取不到 context/redux；3.1+ 必须传 version）——命令式弹窗优先受控形态；hasChecked 仅 risk/highRisk；autoFocusButton 默认 'ok'；keepTopPosition 尺寸变化保持顶部",
+      "ref": "components/DialogPro.md",
+      "files": [
+        "src/views/disposal-panel/index.jsx",
+        "src/views/event-stream/index.jsx"
+      ]
+    },
+    {
+      "antd": "message",
+      "category": "unknown",
+      "eview": null,
+      "importPath": null,
+      "keyDiffs": "未在本 skill 的组件映射（components/*.md 的「antd 迁移注意事项」+ handwrite-templates.md 索引）中找到，需人工评估（可能是低频组件，查 references/components/INDEX.md）",
+      "ref": null,
+      "files": [
+        "src/views/disposal-panel/index.jsx",
+        "src/views/event-stream/aggregate-card.jsx",
+        "src/views/event-stream/index.jsx",
+        "src/views/stream-control/index.jsx",
+        "src/views/top-nav/index.jsx"
+      ]
+    },
+    {
+      "antd": "Divider",
+      "category": "B",
+      "eview": "手写",
+      "importPath": null,
+      "keyDiffs": "**无页面级对应**（仅 Menu.Divider 是菜单内分割线）；手写 <div> + border",
+      "ref": "handwrite-templates.md",
+      "files": [
+        "src/views/event-detail/index.jsx",
+        "src/views/shield-params/index.jsx"
+      ]
+    },
+    {
+      "antd": "Pagination",
+      "category": "A",
+      "eview": "Paging",
+      "importPath": "@cloudsop/eview-ui/Paging",
+      "keyDiffs": "total→**recordCount（必须传）**；current→currentPage；pageSize/pageSizeOptions 同名；showTotal→recordCountDisp（string 替代展示）；onChange(page, pageSize)→**onPageChange(currentPage) + onPageSizeChange(pageSize) 分开两个**；hideConfig=['totalRecord','pageSize','gotoPage'] 隐藏分区；simple→type='simple'；**onPageChange 一旦设置即完全受控**（默认翻页行为被禁用——受控时必须接回调维护 currentPage）",
+      "ref": "components/Paging.md",
+      "files": [
+        "src/views/event-stream/index.jsx"
+      ]
+    },
+    {
+      "antd": "Segmented",
+      "category": "A",
+      "eview": "SelectCard",
+      "importPath": "@cloudsop/eview-ui/SelectCard",
+      "keyDiffs": "data=[{value, text}]；onChange(value, event)（首参即选中值）；defaultValue→初始 value state（**value=null 时取消所有选择**）；size→type（default/small，值域不同）；禁用是 **disable**（不是 disabled，拼写异常表）；仅适合 ≤7 项的单行展示（文档警告）；block 无对应（宽度走 style）；选项带 icon → 并入 text（data 无 icon 字段，text 可传 ReactNode，用 <SvgIcon> 包 inline-flex <div>，见 §选项级图标）",
+      "ref": "components/SelectCard.md",
+      "files": [
+        "src/views/stream-control/index.jsx"
+      ]
+    },
+    {
+      "antd": "Checkbox",
+      "category": "A",
+      "eview": "Checkbox",
+      "importPath": "@cloudsop/eview-ui/Checkbox",
+      "keyDiffs": "[Checkbox] label prop（= antd children）；**onChange(value, checked, event, additionalData) 四参**（首参是 value 不是 event）；indeterminate→halfChecked；labelPosition 默认 after（文本在右，与 antd 一致，勿改） | [Checkbox.Group] **data（不是 options）**，项 {value, text, checked?, disabled?, tipText?, fieldClassName?}；value[]；onChange(newValue[], oldValue[], event)；selectAll 是**对象** {text, checked, onChange}；rows 多行排布如 \"0:1 \\",
+      "ref": "components/Checkbox.md",
+      "files": [
+        "src/views/stream-control/index.jsx"
+      ]
+    },
+    {
+      "antd": "TimePicker",
+      "category": "A",
+      "eview": "TimePicker",
+      "importPath": "@cloudsop/eview-ui/TimePicker",
+      "keyDiffs": "**value→time 数字数组** [时, 分, 秒]（antd 是 dayjs 对象，**必须转数组**）；onChange(time: number[]) 回传数字数组；format 小写 'hh:mm:ss'/'hh:mm'/'mm:ss'；12 小时制 use12HrClock（不是 format 里写 a）；**无 RangePicker**（范围用 TimeRangeSelector——但标注在开发中，建议两个 TimePicker 手动组合）；label 类 props 已废弃；display prop 传入布尔值后将完全由 props 控制显隐（勿轻易传）",
+      "ref": "components/TimePicker.md",
+      "files": [
+        "src/views/stream-control/index.jsx"
+      ]
+    },
+    {
+      "antd": "Dropdown",
+      "category": "A",
+      "eview": "Dropdown",
+      "importPath": "@cloudsop/eview-ui/Dropdown",
+      "keyDiffs": "[Dropdown.Button] text + options=[{text, value, iconUrl?, disable?}] + onClick(value, event) | [Dropdown] **保留 overlay（ReactNode）/trigger（['click','hover','contextMenu'] 数组）/placement（12 值同名）**；antd v5 menu={{items}} 数组形态→**overlay={<Menu>…Menu.Item/SubMenu…</Menu>} children JSX**（见 Menu 行备选的 children 驱动）；antd v5 open→**visible**、onOpenChange→**onVisibleChange(visible)**；getPopupContainer 同名；mountOnBody（默认 false）；**不用 PopUpMenu（文档标注废弃）**",
+      "ref": "components/Dropdown.md",
+      "files": [
+        "src/views/top-nav/index.jsx"
+      ]
+    },
+    {
+      "antd": "Badge",
+      "category": "B",
+      "eview": "手写",
+      "importPath": null,
+      "keyDiffs": "**无对应**；见 [handwrite-templates.md](handwrite-templates.md) §4",
+      "ref": "handwrite-templates.md §4",
+      "files": [
+        "src/views/top-nav/index.jsx"
+      ]
+    },
+    {
+      "antd": "Menu",
+      "category": "A",
+      "eview": "Accordion",
+      "importPath": "@cloudsop/eview-ui/Accordion",
+      "keyDiffs": "[Menu（侧边导航，items 数组）] items→**data=[{title, value, icon?, children?}]**（label→title、key→value、icon 是 url 字符串——**保留 <Icon> shim 时 icon 字段不用**，图标走 customRender? 无——图标省略）；selectedKeys→**selectedValue（单 string）**；onClick({key})→**onClick(node)**（node 是 data 项原始对象，取 node.value）；openKeys→defaultOpenKeys；mode=\"inline\" 收起态→expanded/onExpand(flag)；enableMultiOpen（嵌套菜单多开，默认 false）；forceShowTip='title' 溢出提示；单层平铺菜单：data 无 children + enableExpand={false} | [Menu（需 checkbox 多选/精确同构）] **children 驱动**（Menu.Item/Menu.SubMenu/Menu.Divider，无 items prop——antd v5 items 数组必须转 JSX）；mode（**现只有 vertical 实现**）；**selectable 默认 false——必须显式 selectable={true}**（antd 默认可选中）；selectedKeys/openKeys/defaultOpenKeys/multiple 同名；onOpenChange→**onOpenKeysChange(openKeys)**；onClick/onSelect(event: ClickItemEvent)（event 包装，取 key 方式见下方事件行为表）；triggerSubMenuAction 默认 **'hover'**（antd 默认 click，行为差异见下方事件行为表）；selectable 只在 true 时 onSelect 有效",
+      "ref": "components/Accordion.md",
+      "files": [
+        "src/views/top-nav/index.jsx"
+      ]
+    },
+    {
+      "antd": "Icon（源调用点）",
+      "category": "P",
+      "eview": "SvgIcon（@/shared/SvgIcon）",
+      "importPath": "@/shared/SvgIcon",
+      "keyDiffs": "源 <Icon name=\"x\" size color/> 转换为 @/shared/SvgIcon：① prop 改名 name→src（<SvgIcon src={name} size={n} color={...}/>）；② interactiveProps 搬迁——读 iconCallSites[].tagText 逐 prop（onClick/title/aria-*/role/tabIndex/style/className/id/data-*）原样透传到 <SvgIcon>；③ ReactNode 型 icon prop 位（Menu.SubMenu.icon / Menu.MenuItem.icon / PopUpMenu.icon / 独立 <Icon> 调用点）直接传 <SvgIcon src={name} .../>；④ string 型 icon prop 位（leftIcon/rightIcon/icon/iconUrl/iconLeaf/options[].icon 等收图片路径/base64 的 prop）用 useIcon(name,{size,color?}) 主题响应式预载 base64 data URL（Button 彩色 status 传 color，primary→#fff 固定不翻转；其余/default 不传 color 自动跟随主题文本色翻转；<img>/background-image 是隔离文档、currentColor 无法继承宿主 color，不可不烘焙颜色）；⑤ type 默认 lined（可选 filled/lined-twotone/filled-twotone/round-bg/square-bg），color 经 transform 烘焙进 SVG；⑥ 禁 eview-ui/Icon、eview-ui/SvgIcon、eview-ui/svg-icons、eview-ui/IconButton、@/shared/Icon。方法见 components/Icon.md",
+      "ref": null,
+      "files": [
+        "src/components/metric-card/index.jsx",
+        "src/components/param-card/index.jsx",
+        "src/components/section-card/index.jsx",
+        "src/views/disposal-history/index.jsx",
+        "src/views/disposal-panel/index.jsx",
+        "src/views/event-detail/index.jsx",
+        "src/views/event-stream/aggregate-card.jsx",
+        "src/views/event-stream/event-card.jsx",
+        "src/views/event-stream/index.jsx",
+        "src/views/metrics-bar/index.jsx",
+        "src/views/stream-control/index.jsx",
+        "src/views/top-nav/index.jsx",
+        "index.page.html"
+      ]
+    },
+    {
+      "antd": "Chart",
+      "category": "A",
+      "eview": "Chart",
+      "importPath": "@nce/eview-react/Chart",
+      "keyDiffs": "ict-coder 手写 Chart 共享件迁移到 @nce/eview-react/Chart：① 删除手写共享件（assets/shared/chart.jsx, assets/shared/Chart.jsx），import 改 import Chart from \"@nce/eview-react/Chart\"；② 源 Chart 套壳在 setSimpleOption 前自动注入 { theme, a2ui: true } + watch <html>.dark 自动 re-render，改包导入后自动行为整体丢失——每个 <Chart option> 必须显式补 a2ui: true 与 theme（禁止残留 setSimpleOption(）；③ theme 从全局暗色派生：theme: isDark ? \"hdesign-dark\" : \"hdesign-light\"（isDark 来自 useApp()——context.jsx 的 AppProvider，步骤 3 已保留；禁止写静态字符串），推荐 const chartBase = { a2ui: true, theme: isDark ? \"hdesign-dark\" : \"hdesign-light\" } 聚合后展开进各 option；④ onChartRendered(chart) 的 chart 参数即底层 echarts 实例，直接 chart.on(\"click\",...) / chart.setOption(...)，禁止在回调内再调 chart.getEchartsInstance()（该方法只在组件 ref 上：chartRef.current.getEchartsInstance()）；⑤ name 指定图表类型（BarChart/LineChart/PieChart/GaugeChart 等），option 原样透传给 HUI Charts；⑥ 这里的 hdesign-dark/hdesign-light 是 HUI Charts 图表 option 主题名，与 ConfigProvider theme（evening/lightday）是两套主题系统，勿混用。方法见 components/Chart.md（硬约束 9 + 步骤 8 check-chart-options.cjs 机器验证）",
+      "ref": "components/Chart.md",
+      "files": [
+        "src/views/event-detail/index.jsx",
+        "src/views/shield-params/index.jsx"
+      ],
+      "sharedFilesToRemove": [
+        "assets/shared/chart.jsx",
+        "assets/shared/Chart.jsx"
+      ]
+    }
+  ],
+  "globalRefEui": {
+    "spellingAnomalies": [
+      {
+        "eview": "seprator",
+        "correct": "separator",
+        "component": "Crumbs（另有 sepratorStyle）"
+      },
+      {
+        "eview": "disable",
+        "correct": "disabled",
+        "component": "SelectCard、FileUpload、PopUpMenu 项、ButtonMenu options 项",
+        "note": "仅这些用 disable；Button/TextField/Select/Menu/Tag 等仍用 disabled，勿全局替换"
+      },
+      {
+        "eview": "placeHolder",
+        "correct": "placeholder",
+        "component": "FileUpload、BrowseButton"
+      },
+      {
+        "eview": "upLoadErrorMessage/upLoadSuccessMessage",
+        "correct": "uploadErrorMessage/…",
+        "component": "FileUpload"
+      },
+      {
+        "eview": "disposeTimeOut",
+        "correct": "disposeTimeout",
+        "component": "DivMessage"
+      },
+      {
+        "eview": "disabelCheckAssociated",
+        "correct": "disableCheckAssociated",
+        "component": "TablePro selection、Tree、TreeTable"
+      },
+      {
+        "eview": "enableMulitiExpand",
+        "correct": "enableMultiExpand",
+        "component": "Table"
+      },
+      {
+        "eview": "onRowExpend/expandedRow",
+        "correct": "onRowExpand/…",
+        "component": "Table"
+      },
+      {
+        "eview": "mutiSelectEnable",
+        "correct": "multiSelectEnable",
+        "component": "JList、TreeTable"
+      },
+      {
+        "eview": "enablHorzScroll",
+        "correct": "enableHorzScroll",
+        "component": "Select、InputSelect、Popup"
+      },
+      {
+        "eview": "minimizModalEnable",
+        "correct": "minimizeModalEnable",
+        "component": "Dialog"
+      }
+    ],
+    "antdToEviewRenames": [
+      {
+        "antd": "type(primary/danger)",
+        "eview": "status(primary/risk)",
+        "component": "Button"
+      },
+      {
+        "antd": "children 文字",
+        "eview": "text",
+        "component": "Button/TextButton/DivMessage/LabelField"
+      },
+      {
+        "antd": "Select",
+        "eview": "SelectPro（mode single/singleSearch/multiple/multiSearch；placeholder 同名保留——defaultLabel 是旧 Select 的，不用）",
+        "component": "SelectPro"
+      },
+      {
+        "antd": "checked",
+        "eview": "toggled",
+        "component": "Toggle"
+      },
+      {
+        "antd": "onChange",
+        "eview": "onToggle",
+        "component": "Toggle"
+      },
+      {
+        "antd": "count",
+        "eview": "starCount",
+        "component": "Rating"
+      },
+      {
+        "antd": "percent",
+        "eview": "current",
+        "component": "ProgressBar"
+      },
+      {
+        "antd": "title(tooltip 内容)",
+        "eview": "content",
+        "component": "Tooltip"
+      },
+      {
+        "antd": "picker",
+        "eview": "type",
+        "component": "DatePicker"
+      },
+      {
+        "antd": "value(dayjs)",
+        "eview": "time(数字数组[时,分,秒])",
+        "component": "TimePicker"
+      },
+      {
+        "antd": "current(下标)",
+        "eview": "currentStep(对应 data[].value)",
+        "component": "Wizards(Steps)"
+      },
+      {
+        "antd": "activeKey",
+        "eview": "selectedIndex(数字下标)",
+        "component": "Tab"
+      },
+      {
+        "antd": "items",
+        "eview": "data",
+        "component": "SelectCard/CheckboxGroup/RadioGroup/Wizards/Accordion"
+      },
+      {
+        "antd": "options 的 label",
+        "eview": "text",
+        "component": "SelectPro 系全部"
+      },
+      {
+        "antd": "dataSource",
+        "eview": "dataset",
+        "component": "TablePro(Table)"
+      },
+      {
+        "antd": "total",
+        "eview": "recordCount",
+        "component": "Paging"
+      },
+      {
+        "antd": "spinning",
+        "eview": "isOpen",
+        "component": "Loader"
+      },
+      {
+        "antd": "footer(ReactNode)",
+        "eview": "自写(children 底部排 Button——DialogPro 无 buttons prop)",
+        "component": "DialogPro(Modal)"
+      },
+      {
+        "antd": "open",
+        "eview": "isOpen(DialogPro) / visible(Drawer) / display(DivMessage)",
+        "component": "弹层系（不统一，查 visibilityProps）"
+      },
+      {
+        "antd": "destroyOnClose(默认false)",
+        "eview": "destroyOnClose(默认true)",
+        "component": "DialogPro/MessageDialogPro"
+      },
+      {
+        "antd": "indicator(size)",
+        "eview": "type(global/local/micro)",
+        "component": "Loader"
+      }
+    ],
+    "callbackSignatures": [
+      {
+        "component": "TextField/TextArea/HexField",
+        "signature": "onChange(value1, value2, event)",
+        "note": "新值/旧值/事件，首参是值"
+      },
+      {
+        "component": "SelectPro",
+        "signature": "onChange(value, options)",
+        "note": "两参；options 是选中项对象/数组（labelInValue 替代）。搜索模式 onInputChange 必填"
+      },
+      {
+        "component": "MultipleSelect",
+        "signature": "onChange(value[], changeValue[], event)"
+      },
+      {
+        "component": "InputSelect",
+        "signature": "onChange(value, oldValue)"
+      },
+      {
+        "component": "Checkbox",
+        "signature": "onChange(value, checked, event, additionalData)",
+        "note": "四参"
+      },
+      {
+        "component": "CheckboxGroup",
+        "signature": "onChange(newValue[], oldValue[], event)"
+      },
+      {
+        "component": "Radio",
+        "signature": "onChange(value, event)"
+      },
+      {
+        "component": "RadioGroup",
+        "signature": "onChange(value, oldValue, event)"
+      },
+      {
+        "component": "SelectCard",
+        "signature": "onChange(value, event)",
+        "note": "首参即选中值"
+      },
+      {
+        "component": "Toggle",
+        "signature": "onToggle(value)",
+        "note": "事件名也变了"
+      },
+      {
+        "component": "Spinner",
+        "signature": "onChange(value) 仅有效值；onError(value) 无效值；onBlur(value)——参数是值不是事件"
+      },
+      {
+        "component": "SearchInput",
+        "signature": "onSearch(value)",
+        "note": "值变化也触发，需防抖"
+      },
+      {
+        "component": "Rating",
+        "signature": "onClick(event, value)",
+        "note": "event 在前！且事件名是 onClick"
+      },
+      {
+        "component": "DatePicker",
+        "signature": "onChange(date, {moment, isDst, unix, utcTime})"
+      },
+      {
+        "component": "TimePicker",
+        "signature": "onChange(time: number[])"
+      },
+      {
+        "component": "IPInput",
+        "signature": "onChange(value, event)；IPAddress onChange(value) 单参"
+      },
+      {
+        "component": "CategorySearch",
+        "signature": "onSearch(category, value)；onClear(oldValue, newValue)——old 在前"
+      },
+      {
+        "component": "FileUpload",
+        "signature": "onChange(event, itemList)——event 在前；onReload({event, data})"
+      },
+      {
+        "component": "Table",
+        "signature": "onRowClick(row, e)；onRowRightClick(e, row)——右键事件在前；onColumnSort(sortColumn, sortType)"
+      },
+      {
+        "component": "TablePro",
+        "signature": "onChange(currentDataset, changeEvent)——分页/排序/筛选统一"
+      },
+      {
+        "component": "Tab",
+        "signature": "onClick(index, title, event)",
+        "note": "不是 onChange；index 是下标"
+      },
+      {
+        "component": "Panel",
+        "signature": "onExpand(selectedIndex, event)——下标"
+      },
+      {
+        "component": "Tree",
+        "signature": "onSelect(selectedKeys, node, event)；onCheck(checkedKeys, node)；onExpand 必须接"
+      },
+      {
+        "component": "Popup",
+        "signature": "onItemClick(item, e)——item 是数据项"
+      },
+      {
+        "component": "PopUpMenu",
+        "signature": "onClick({text, value, clickItem})"
+      },
+      {
+        "component": "ButtonMenu",
+        "signature": "onClick(value, event)"
+      },
+      {
+        "component": "Crumbs",
+        "signature": "onClick(url, event)——组件级非每项"
+      },
+      {
+        "component": "DialogPro/MessageDialogPro",
+        "signature": "onClose(event) 不自动关闭",
+        "note": "必须自己 setIsOpen(false)"
+      },
+      {
+        "component": "Drawer",
+        "signature": "onClose(event?: {type: ok/cancel/mask}) 不自动关闭"
+      },
+      {
+        "component": "Paging",
+        "signature": "onPageChange(currentPage)；onPageSizeChange(pageSize)",
+        "note": "antd onChange(page, pageSize) 拆两个"
+      }
+    ],
+    "visibilityProps": {
+      "isOpen": [
+        "DialogPro",
+        "MessageDialogPro",
+        "PopUpMenu(废弃)",
+        "Loader"
+      ],
+      "visible": [
+        "Drawer",
+        "Tooltip",
+        "Dropdown"
+      ],
+      "display": [
+        "Popup",
+        "DivMessage(默认 true)",
+        "LinkField(默认 true)"
+      ],
+      "iconDisplay": [
+        "HelpTip(默认 true)"
+      ],
+      "isShow": [
+        "Shade(默认 true)"
+      ],
+      "none": [
+        "PopConfirm(内部管理)",
+        "PageMessage",
+        "FormMessage(父级条件渲染)"
+      ],
+      "notes": "所有弹层 onClose 均不自动关闭；DialogPro/MessageDialogPro 的 destroyOnClose 默认 true（antd 默认 false）；Pro 优先：Select→SelectPro、Table→TablePro、Modal→DialogPro、Modal.confirm→MessageDialogPro、Form→FormPro，旧版导入即违规"
+    }
+  },
+  "importRewrites": [
+    {
+      "file": "app.jsx",
+      "addImports": [],
+      "deleteOnlyNames": [
+        "Empty"
+      ],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": false
+    },
+    {
+      "file": "src/views/event-stream/index.jsx",
+      "addImports": [
+        {
+          "eview": "Button",
+          "importPath": "@cloudsop/eview-ui/Button"
+        },
+        {
+          "eview": "Paging",
+          "importPath": "@cloudsop/eview-ui/Paging"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [
+        "Empty"
+      ],
+      "compoundFlags": [
+        {
+          "antd": "Modal",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        }
+      ],
+      "unknownNames": [
+        "message"
+      ],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/components/level-tag/index.jsx",
+      "addImports": [
+        {
+          "eview": "Tag",
+          "importPath": "@cloudsop/eview-ui/Tag"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": false
+    },
+    {
+      "file": "src/components/metric-card/index.jsx",
+      "addImports": [
+        {
+          "eview": "Tag",
+          "importPath": "@cloudsop/eview-ui/Tag"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/components/status-tag/index.jsx",
+      "addImports": [
+        {
+          "eview": "Tag",
+          "importPath": "@cloudsop/eview-ui/Tag"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": false
+    },
+    {
+      "file": "src/views/event-detail/index.jsx",
+      "addImports": [
+        {
+          "eview": "Tag",
+          "importPath": "@cloudsop/eview-ui/Tag"
+        },
+        {
+          "eview": "ProgressBar",
+          "importPath": "@cloudsop/eview-ui/ProgressBar"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        },
+        {
+          "eview": "Chart",
+          "importPath": "@nce/eview-react/Chart"
+        }
+      ],
+      "deleteOnlyNames": [
+        "Divider"
+      ],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/views/event-stream/aggregate-card.jsx",
+      "addImports": [
+        {
+          "eview": "Tag",
+          "importPath": "@cloudsop/eview-ui/Tag"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [
+        "message"
+      ],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/views/event-stream/event-card.jsx",
+      "addImports": [
+        {
+          "eview": "Tag",
+          "importPath": "@cloudsop/eview-ui/Tag"
+        },
+        {
+          "eview": "ProgressBar",
+          "importPath": "@cloudsop/eview-ui/ProgressBar"
+        },
+        {
+          "eview": "Button",
+          "importPath": "@cloudsop/eview-ui/Button"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/views/metrics-bar/index.jsx",
+      "addImports": [
+        {
+          "eview": "Tag",
+          "importPath": "@cloudsop/eview-ui/Tag"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/components/param-card/index.jsx",
+      "addImports": [
+        {
+          "eview": "ProgressBar",
+          "importPath": "@cloudsop/eview-ui/ProgressBar"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/views/disposal-history/index.jsx",
+      "addImports": [
+        {
+          "eview": "TimeLine",
+          "importPath": "@cloudsop/eview-ui/TimeLine"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/views/disposal-panel/index.jsx",
+      "addImports": [
+        {
+          "eview": "SelectPro",
+          "importPath": "@cloudsop/eview-ui/SelectPro"
+        },
+        {
+          "eview": "Toggle",
+          "importPath": "@cloudsop/eview-ui/Toggle"
+        },
+        {
+          "eview": "Button",
+          "importPath": "@cloudsop/eview-ui/Button"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [
+        {
+          "antd": "Radio",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        },
+        {
+          "antd": "DatePicker",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        },
+        {
+          "antd": "Input",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        },
+        {
+          "antd": "Modal",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        }
+      ],
+      "unknownNames": [
+        "message"
+      ],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/views/stream-control/index.jsx",
+      "addImports": [
+        {
+          "eview": "SelectPro",
+          "importPath": "@cloudsop/eview-ui/SelectPro"
+        },
+        {
+          "eview": "Toggle",
+          "importPath": "@cloudsop/eview-ui/Toggle"
+        },
+        {
+          "eview": "Button",
+          "importPath": "@cloudsop/eview-ui/Button"
+        },
+        {
+          "eview": "SelectCard",
+          "importPath": "@cloudsop/eview-ui/SelectCard"
+        },
+        {
+          "eview": "TimePicker",
+          "importPath": "@cloudsop/eview-ui/TimePicker"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [
+        {
+          "antd": "DatePicker",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        },
+        {
+          "antd": "Checkbox",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        }
+      ],
+      "unknownNames": [
+        "message"
+      ],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/views/top-nav/index.jsx",
+      "addImports": [
+        {
+          "eview": "SelectPro",
+          "importPath": "@cloudsop/eview-ui/SelectPro"
+        },
+        {
+          "eview": "Dropdown",
+          "importPath": "@cloudsop/eview-ui/Dropdown"
+        },
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [
+        "Badge"
+      ],
+      "compoundFlags": [
+        {
+          "antd": "Input",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        },
+        {
+          "antd": "Menu",
+          "reason": "compound：按文件实际 JSX 子用法查 references/component-mapping.md 成员拆解行定导入（如 <Input.TextArea>→TextArea，非 Input 的 TextField）"
+        }
+      ],
+      "unknownNames": [
+        "message"
+      ],
+      "removeIconsImport": true
+    },
+    {
+      "file": "src/views/shield-params/index.jsx",
+      "addImports": [
+        {
+          "eview": "Chart",
+          "importPath": "@nce/eview-react/Chart"
+        }
+      ],
+      "deleteOnlyNames": [
+        "Divider"
+      ],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": false
+    },
+    {
+      "file": "src/components/section-card/index.jsx",
+      "addImports": [
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": true
+    },
+    {
+      "file": "index.page.html",
+      "addImports": [
+        {
+          "eview": "SvgIcon",
+          "importPath": "@/shared/SvgIcon"
+        }
+      ],
+      "deleteOnlyNames": [],
+      "compoundFlags": [],
+      "unknownNames": [],
+      "removeIconsImport": true
+    }
+  ]
+}

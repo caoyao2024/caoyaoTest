@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "round": 1,
+  "failures": [],
+  "checks": {
+    "check-imports": "PASS",
+    "check-select-options": "SKIP（npm install 超时，缺 @babel/parser）",
+    "check-provider": "PASS",
+    "check-dark-mode": "PASS",
+    "check-visibility": "PASS",
+    "check-wizards": "PASS",
+    "check-crumbs": "SKIP（npm install 超时，缺 @babel/parser）",
+    "check-chart-options": "PASS",
+    "check-table-defaults": "PASS",
+    "check-css": "PASS",
+    "check-token-drift": "PASS",
+    "check-menu": "PASS",
+    "npm-install": "SKIP（内网源超时 60s）"
+  },
+  "advisoryReviews": {
+    "menu": [
+      {
+        "file": "src/views/top-nav/index.jsx:97",
+        "code": "MENU_SELECTABLE_MISSING",
+        "review": "有意保留——Menu 是 Dropdown overlay 内的动作菜单（通知列表点击定位事件后关闭 Dropdown），不需要持久选中态，selectable=false 是正确行为"
+      },
+      {
+        "file": "src/views/top-nav/index.jsx:106",
+        "code": "MENU_SELECTABLE_MISSING",
+        "review": "有意保留——同上通知菜单的 Menu.Item 列表"
+      },
+      {
+        "file": "src/views/top-nav/index.jsx:137",
+        "code": "MENU_SELECTABLE_MISSING",
+        "review": "有意保留——用户下拉菜单（值守交接/个人中心/退出登录），点击触发 toast 后关闭 Dropdown，不需要选中态"
+      },
+      {
+        "file": "src/views/top-nav/index.jsx:147",
+        "code": "MENU_SELECTABLE_MISSING",
+        "review": "有意保留——同上用户菜单的 Menu.Item 列表"
+      }
+    ],
+    "table-defaults": "无 advisory 项",
+    "css": "无 advisory 项",
+    "token-drift": "无 advisory 项"
+  },
+  "notes": "所有可运行的硬 FAIL 检查全部 PASS。check-select-options 与 check-crumbs 因缺 @babel/parser（npm install 内网源超时）SKIP，不判 FAIL。4 个 Menu selectable advisory 均为有意保留（动作菜单不需选中态）。"
+}

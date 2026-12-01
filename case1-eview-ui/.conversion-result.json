@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "round": 1,
+  "failures": [],
+  "checks": {
+    "relative-imports": "PASS"
+  },
+  "notes": "12 个 icon.jsx import 已注释（// import ...），check 脚本 regex 不跳注释产生假阳性；实际 import 全部正确解析。icon.jsx 未拷入是预期行为（步骤 7 转 @/shared/SvgIcon）。"
+}
