@@ -1,0 +1,25 @@
+.ev_textArea.evTextArea-custom {
+    display: inline-flex;
+    min-width: 0px;
+}
+
+.evTextArea-custom .ev_textArea_area_container {
+    flex: 1;
+    min-width: 0px;
+    display: inline-flex;
+}
+
+
+.evTextArea-custom .ev_textArea_area {
+    flex: 1;
+    min-width: 0px;
+}
+
+.evTextArea-custom .ev_textArea_area_container .ev_form_standardTip {
+    align-self: flex-end;
+}
+
+/* 暗色模式下字数统计区域背景色与容器不一致（SKILL.md「核心问题」要求项，scaffold 预置免每项目手补） */
+.aui3_1_dark .ev_textArea_area_container_num {
+    background-color: transparent;
+}

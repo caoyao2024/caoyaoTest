@@ -1,0 +1,344 @@
+{
+  "migrationPlan": [
+    {
+      "antd": "Empty",
+      "category": "A",
+      "eview": "Empty",
+      "importPath": "@nce/eview-react/Empty",
+      "shellComponent": false,
+      "keyDiffs": "type=\"success\"（成功无数据）/ \"fail\"（失败）；description 可放按钮",
+      "ref": "components/Empty.md",
+      "files": [
+        "app.jsx"
+      ]
+    },
+    {
+      "antd": "Input",
+      "category": "A",
+      "eview": "TextField",
+      "importPath": "@/shared/TextField",
+      "shellComponent": true,
+      "keyDiffs": "[Input] onChange(value, oldValue, event) 首参是值；validator 返回 {result,message}；required 自带星号；无 allowClear/rules/onPressEnter；**prefix/suffix 直接透传**（包壳 @/shared/TextField 已支持 prefix——内部 .prefix-wrapper 绝对定位实现，用法与 suffix 一致；suffix 透传 eview 原生；antd 调用点 prefix/suffix 原样搬，**禁止用外层 DOM 包裹 TextField + 前后缀节点**）；⚠️ 导入 @/shared/TextField（包壳，非 @nce/eview-react/TextField） | [Input.TextArea] onChange(targetValue, value, event)；onBlur(event) 无 value；maxLength 自带右下角计数（替代 showCount）；无 autoSize/allowClear；无 ref 方法；⚠️ 导入 @/shared/TextArea（包壳，非 @nce/eview-react/TextArea） | [Input.Search] onSearch 值变化也触发（需防抖）；onClear(value)；placeholder 保留；onSuggest vs popItems 互斥；⚠️ 导入 @/shared/SearchInput（包壳，非 @nce/eview-react/SearchInput） | [Input.Password] 需 isAllowToModifyPasswordByProps 才能 props 清空/回填；autoComplete=\"off\"",
+      "ref": "components/TextField.md",
+      "files": [
+        "src/views/icon-gallery/index.jsx"
+      ]
+    },
+    {
+      "antd": "Segmented",
+      "category": "A",
+      "eview": "SelectCard",
+      "importPath": "@nce/eview-react/SelectCard",
+      "shellComponent": false,
+      "keyDiffs": "映射同 Radio.Button：options 字符串数组或 {label,value} 对象数组 → data=[{text,value}]；defaultValue 转为初始 value state；block→无对应（宽度走 style/itemStyle）；disabled→disable；onChange(value) 首参即为选中值；选项带 icon → 并入 text（SelectCard data 无 icon 字段，见 SelectCard.md §选项图标）",
+      "ref": "components/SelectCard.md",
+      "files": [
+        "src/views/icon-gallery/index.jsx"
+      ]
+    },
+    {
+      "antd": "Tooltip",
+      "category": "A",
+      "eview": "TipBox",
+      "importPath": "@nce/eview-react/TipBox",
+      "shellComponent": false,
+      "keyDiffs": "包裹式（<TipBox content><目标/></TipBox>）；direction 12 方位；trigger=\"hover\"/\"click\"/\"focus\"",
+      "ref": "components/TipBox.md",
+      "files": [
+        "src/views/icon-gallery/index.jsx"
+      ]
+    },
+    {
+      "antd": "IconPlus",
+      "category": "A",
+      "eview": "IconPlusIc*",
+      "importPath": "@hui/icon-plus",
+      "shellComponent": false,
+      "keyDiffs": "ict-coder 在线 <IconPlus name=\"ic_<domain>_<rest>\"> → @hui/icon-plus 静态 import。名解析纯公式（无 catalog/无在线）：normalizeIconPlusName(name) = \"IconPlus\" + name.split(/[_\\.\\s-]/).map(首字母大写).join(\"\")，如 ic_public_files → IconPlusIcPublicFiles、ic_ict_network_settings → IconPlusIcIctNetworkSettings。prop 映射：size→iconSize（原样透传 rem/px/数字）、color→iconColor（有 hex 用 ['#hex']，无传 ['currentcolor']）、variant→type（filled→type=\"filled\"，lined 默认省略）。可点击图标直接挂 onClick+title（IconButton 弃用）。⚠️ 硬约束：改写时必须保留原 DOM/交互 props（onClick/onMouse*/title/aria-*/role/tabIndex/style/className/id/data-*），match-icons.cjs --apply 自动透传，residual 手改须复核（check-icon-plus.cjs 拦 PROP_DROPPED）。残留 <IconPlus name> = 未转换缺陷（check-icon-plus.cjs 硬 FAIL）。<Icon src=...>（SVG lucide）原样搬入不转。运行 node scripts/match-icons.cjs <工程根> --apply 自动改写",
+      "ref": "components/Icon.md",
+      "files": [
+        "src/views/icon-gallery/index.jsx",
+        "index.page.html"
+      ]
+    }
+  ],
+  "globalRef": {
+    "spellingAnomalies": [
+      {
+        "eview": "seprator",
+        "correct": "separator",
+        "component": "Crumbs"
+      },
+      {
+        "eview": "taggledChildren",
+        "correct": "toggledChildren",
+        "component": "Toggle"
+      },
+      {
+        "eview": "disable",
+        "correct": "disabled",
+        "component": "SelectCard/FileUpload/PopUpMenu",
+        "note": "仅这三组件用 disable；Toggle/Button/Checkbox/Radio 等仍用 disabled，勿误改"
+      },
+      {
+        "eview": "status",
+        "antd": "type",
+        "component": "Button"
+      },
+      {
+        "eview": "defaultLabel",
+        "antd": "placeholder",
+        "component": "Select",
+        "note": "仅 @/shared/Select 转 placeholder→defaultLabel；@/shared/InputSelect 与 @/shared/MultipleSelect 保留 placeholder，勿转 defaultLabel（见 InputSelect.md §反面示例）"
+      },
+      {
+        "eview": "toggled",
+        "antd": "checked",
+        "component": "Toggle"
+      },
+      {
+        "eview": "iconSize",
+        "antd": "size",
+        "component": "icon-plus"
+      }
+    ],
+    "callbackSignatures": [
+      {
+        "component": "TextField",
+        "signature": "onChange(value, oldValue, event)",
+        "note": "首参是值不是 event"
+      },
+      {
+        "component": "Select",
+        "signature": "onChange(value, oldValue, text, oldText, event)",
+        "note": "五参"
+      },
+      {
+        "component": "TextArea",
+        "signature": "onChange(targetValue, value, event)"
+      },
+      {
+        "component": "MultipleSelect",
+        "signature": "onChange(value[], changeValue[], event)"
+      },
+      {
+        "component": "SearchInput",
+        "signature": "onSearch(value)",
+        "note": "值变化也触发，需防抖"
+      },
+      {
+        "component": "Button",
+        "signature": "onClick(event, additionalData)",
+        "note": "第二参是业务数据"
+      },
+      {
+        "component": "Tab",
+        "signature": "onClick(index, title, event)",
+        "note": "不是 onChange"
+      },
+      {
+        "component": "Toggle",
+        "signature": "onToggle(value)"
+      },
+      {
+        "component": "Spinner",
+        "signature": "onChange(value)",
+        "note": "只在有效值触发"
+      },
+      {
+        "component": "Checkbox",
+        "signature": "onChange(value, checked, event, additionalData)"
+      },
+      {
+        "component": "Radio",
+        "signature": "onChange(value, event)",
+        "note": "参数顺序有冲突，用兼容写法"
+      },
+      {
+        "component": "DragInput",
+        "signature": "onChange(value[])",
+        "note": "value 永远是数组"
+      },
+      {
+        "component": "TreeSelector",
+        "signature": "onChange(value: string|string[], checkedKeys?)",
+        "note": "首参是 id"
+      },
+      {
+        "component": "DatePicker",
+        "signature": "onChange(dateString, date?, target?, dstDate?)",
+        "note": "首参是字符串非 dayjs 对象——与 antd (date, dateString) 顺序相反，须换序；range 模式 target 为 from/to；value 类型 dayjs→native Date 须 .toDate()"
+      }
+    ]
+  },
+  "antdComponents": {
+    "ConfigProvider": [
+      "app.jsx"
+    ],
+    "Empty": [
+      "app.jsx"
+    ],
+    "Input": [
+      "src/views/icon-gallery/index.jsx"
+    ],
+    "Segmented": [
+      "src/views/icon-gallery/index.jsx"
+    ],
+    "Tooltip": [
+      "src/views/icon-gallery/index.jsx"
+    ]
+  },
+  "iconPlusCallSites": [
+    {
+      "file": "src/views/icon-gallery/index.jsx",
+      "line": 287,
+      "name": "user",
+      "type": "literal"
+    },
+    {
+      "file": "src/views/icon-gallery/index.jsx",
+      "line": 291,
+      "name": "setting-network",
+      "type": "literal"
+    },
+    {
+      "file": "src/views/icon-gallery/index.jsx",
+      "line": 295,
+      "name": "home",
+      "type": "literal"
+    },
+    {
+      "file": "src/views/icon-gallery/index.jsx",
+      "line": 299,
+      "name": "shield",
+      "type": "literal"
+    },
+    {
+      "file": "src/views/icon-gallery/index.jsx",
+      "line": 324,
+      "name": "item.name",
+      "type": "dynamic"
+    },
+    {
+      "file": "src/views/icon-gallery/index.jsx",
+      "line": 345,
+      "name": "bell",
+      "type": "literal"
+    },
+    {
+      "file": "src/views/icon-gallery/index.jsx",
+      "line": 363,
+      "name": "search",
+      "type": "literal"
+    },
+    {
+      "file": "src/views/icon-gallery/index.jsx",
+      "line": 367,
+      "name": "download",
+      "type": "literal"
+    },
+    {
+      "file": "src/views/icon-gallery/index.jsx",
+      "line": 371,
+      "name": "lock",
+      "type": "literal"
+    },
+    {
+      "file": "src/views/icon-gallery/index.jsx",
+      "line": 375,
+      "name": "cloud",
+      "type": "literal"
+    },
+    {
+      "file": "index.page.html",
+      "line": 6578,
+      "name": "user",
+      "type": "literal"
+    },
+    {
+      "file": "index.page.html",
+      "line": 6582,
+      "name": "setting-network",
+      "type": "literal"
+    },
+    {
+      "file": "index.page.html",
+      "line": 6586,
+      "name": "home",
+      "type": "literal"
+    },
+    {
+      "file": "index.page.html",
+      "line": 6590,
+      "name": "shield",
+      "type": "literal"
+    },
+    {
+      "file": "index.page.html",
+      "line": 6615,
+      "name": "item.name",
+      "type": "dynamic"
+    },
+    {
+      "file": "index.page.html",
+      "line": 6636,
+      "name": "bell",
+      "type": "literal"
+    },
+    {
+      "file": "index.page.html",
+      "line": 6654,
+      "name": "search",
+      "type": "literal"
+    },
+    {
+      "file": "index.page.html",
+      "line": 6658,
+      "name": "download",
+      "type": "literal"
+    },
+    {
+      "file": "index.page.html",
+      "line": 6662,
+      "name": "lock",
+      "type": "literal"
+    },
+    {
+      "file": "index.page.html",
+      "line": 6666,
+      "name": "cloud",
+      "type": "literal"
+    }
+  ],
+  "chartCallSites": {
+    "sharedFiles": [
+      "public/shared/chart.jsx",
+      "public/shared/Chart.jsx"
+    ],
+    "imports": [],
+    "callSites": []
+  },
+  "ipInputCallSites": {
+    "sharedFiles": [
+      "public/shared/ip-input.jsx"
+    ],
+    "imports": [],
+    "callSites": []
+  },
+  "i18nScenario": {
+    "scenario": "A",
+    "reactIntl": {
+      "used": false,
+      "files": []
+    },
+    "i18next": {
+      "used": false,
+      "files": []
+    },
+    "antdLocaleImports": [],
+    "antdLocaleFiles": [],
+    "businessLocaleFiles": [],
+    "hasDayjs": false,
+    "wired": true
+  }
+}
