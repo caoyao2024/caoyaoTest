@@ -1,0 +1,156 @@
+# CheckboxGroup 复选框组
+
+> 分类：数据录入
+
+本组件用于定义一组复选框，设置选中项以及复选框与文本的位置，同时支持选中变化回调和自定义样式。
+
+
+## antd 迁移注意事项
+
+> 迁移分类：A｜本表由 build-migration-plan.cjs 解析生成迁移计划
+
+| antd 写法 | eview 写法 | 迁移要点 |
+|-----------|-----------|----------|
+| `Checkbox.Group` | `CheckboxGroup` | **`data`（不是 options）**，项 `{value, text, checked?, disabled?, tipText?, fieldClassName?}`；`value[]`；`onChange(newValue[], oldValue[], event)`；`selectAll` 是**对象** `{text, checked, onChange}`；`rows` 多行排布如 `"0:1 \| 2:4 \| 5"` |
+
+## API
+
+|方法名|描述|参数|返回值|
+|---|---|---|---|
+|getValue|用来获取被选中复选框的值|无|复选框的值（array）|
+|validate|校验必填项，当required为true时，若未选中任何项则返回false|无|boolean|
+
+### 属性
+
+| 属性名称 | 描述 | 输入 | 默认 |
+|-----|-----|-----|-----|
+| data | 设置checkbox的数据：let data=[{value:1,text:"MALE",checked:true,tipText:"Male"},{value:2,text:"222",disabled:false,fieldClassName:"custom-cls"},{value:3,text:"333"}] 其中checked设置是否选中，value为数据库存取值，text为文本展示值，tipText为气泡提示内容，disabled设置单项是否灰化，fieldClassName设置单项的自定义class | array |  |
+| id | 设置CheckboxGroup的id | string |  |
+| className | 通过自定义class来添加自定义样式，可控制整个组件的整体样式（最外层div）例如：margin、padding | string |  |
+| style | 通过自定义style来添加自定义样式，可控制整个组件的整体样式（最外层div）例如：margin、padding | object |  |
+| label | 设置CheckboxGroup的文本名称 | string |  |
+| labelClassName | 通过添加class的方式控制label的样式，可用来调节复选框组和复选框组文本名字之间的间距 | string |  |
+| labelStyle | 通过添加style的方式控制label的样式，可用来调节复选框组和复选框组文本名字之间的间距 | object |  |
+| fieldStyle | 设置复选框组件(checkbox + label)的样式，例如width | object |  |
+| fieldClassName | 通过className设置每个checkbox的样式 | string |  |
+| itemClassName | 设置每个checkbox项的className样式 | string |  |
+| itemStyle | 设置每个checkbox项的style样式 | object |  |
+| tipData | 配置Checkbox气泡提示，参考[Tooltip](/components/Tooltip/) | object |  |
+| labelPosition | CheckboxGroup的文本名称与复选框组的位置，before代表了文本名称在复选框组的左边，after代表了文本名称在复选框组的右边 | enum:<br>&nbsp;"before"<br>&nbsp;"after"<br> | "before" |
+| itemLabelPosition | CheckboxGroup中单个checkbox的文本名称与复选框的位置，before代表了文本名称在复选框的左边，after代表了文本名称在复选框的右边 | enum:<br>&nbsp;"before"<br>&nbsp;"after"<br> | "after" |
+| value | 设置所选值的值 | array |  |
+| tipStyle | 校验提示气泡框的样式 | object |  |
+| tipValidatorClass | 校验提示框的自定义className | string |  |
+| required | 设置组件是否为必填项 | boolean | false |
+| disabled | 设置组件的灰化状态 | boolean | false |
+| onChange | 设置CheckboxGroup的onChange事件，会传递参数为：<br><br>**签名:**<br>`function(newValue: array, oldValue: array, event: Object) => void`<br>*newValue:* 当前复选框选中的值<br>*oldValue:* 上一次复选框选中的值<br>*event:* 原生点击事件 | function |  |
+| selectAll | 提供"全选"复选框功能。格式为对象：`{text: "全选", checked: true, onChange: this.handleAllChange}`，其中text为全选复选框的标签文本（默认为"All"），checked设置初始选中状态，onChange为全选复选框变化时的回调函数。回调参数为`(selectedValues, event)`。如果设置了selectAll.checked，其优先级高于单个项的checked和value值。 | object |  |
+| rows | 指定checkbox元素在多行多列中的排列方式。例如：`rows="0:1 \| 2:4 \| 6"` 表示第0到1个checkbox在第一行，第2到4个checkbox在第二行，第6个checkbox在第三行；若未设置rows属性，则checkbox按行内排列。也支持逗号分隔的网格模式，如 `rows="0,3 \| 2,4 \| 5"` 表示第0和3个checkbox在第一行，第2和4个在第二行，第5个在第三行。两种格式不可混用。 | string |  |
+| validtor | 设置最小和最大选择数量的校验规则。格式为对象：`{minSelect: 2, minSelectMsg: 'Min Select : 2', maxSelect: 4, maxSelectMsg: 'Max Select : 4'}`，其中minSelect为最少选择数，minSelectMsg为不满足最少选择数时的提示文本，maxSelect为最多选择数，maxSelectMsg为超过最多选择数时的提示文本。 | object |  |
+| version | 设置组件版本，用于控制样式版本（如'aui3-1'），未设置时从ConfigProvider的context中获取 | string |  |
+
+## 使用示例
+
+### 基本属性设置
+
+基本属性设置
+
+```jsx
+import CheckboxGroup from 'eview-ui/CheckboxGroup';
+
+const data = [
+  { value: 1, text: 'MALE', tipText: 'Male' },
+  { value: 2, text: 'FEMALE', tipText: 'Female' },
+  { value: 3, text: 'NONE', tipText: 'None' },
+];
+
+<CheckboxGroup label="Checkgroup of no item is selected:" data={data} />
+
+// value 设置选中项（数组）
+<CheckboxGroup
+  label="Checkgroup of some selected items:"
+  value={[1]}
+  data={data}
+  tipData={{ placement: 'top', overlayClassName: 'custom-class-name', overlayStyle: { fontWeight: 'bold' } }}
+/>
+
+<CheckboxGroup label="Checkgroup of mandatory parameters:" required={true} data={data} />
+```
+
+### 事件处理
+
+事件处理
+
+```jsx
+import CheckboxGroup from 'eview-ui/CheckboxGroup';
+
+const data = [
+  { value: 1, text: "MALE", tipText: "Male", checked: true },
+  { value: 2, text: "FEMALE" },
+  { value: 3, text: "NONE" },
+];
+
+// onChange(newValue, oldValue, event)：前两参是选中值数组（非 event）
+<CheckboxGroup
+  label="Callback event"
+  value={[3]}
+  onChange={(newValue, oldValue, event) => {
+    // newValue 当前选中值数组，oldValue 上次选中值数组
+  }}
+  data={data}
+  ref={(group) => {
+    // group.getValue() 返回选中值数组
+  }}
+/>
+```
+
+### 校验器
+
+校验器（使用validtor属性进行最小/最大选择数量校验，配合selectAll全选和rows多行排列）
+
+```jsx
+import CheckboxGroup from 'eview-ui/CheckboxGroup';
+
+const data = [
+  { value: 0, text: 'Apple', tipText: 'Apple' },
+  { value: 1, text: 'Honor', tipText: 'Honor' },
+  { value: 2, text: 'Oneplus', tipText: 'Oneplus' },
+  { value: 3, text: 'ZTE', tipText: 'ZTE' },
+  { value: 4, text: 'Lenovo', tipText: 'Lenovo' },
+  { value: 5, text: 'Motorola', tipText: 'Motorola' },
+  { value: 6, text: 'Samsung', tipText: 'Samsung' },
+];
+
+const data1 = [
+  { value: 1, text: 'USA' },
+  { value: 2, text: 'UK' },
+  { value: 3, text: 'CHINA' },
+];
+
+// validtor：最小/最大选择数量校验
+const validtorRule = { minSelect: 2, minSelectMsg: 'Min Select : 2', maxSelect: 4, maxSelectMsg: 'Max Select : 4' };
+
+// selectAll 是对象 {text, checked, onChange}，onChange(selectedValues, event)
+const selectAll = {
+  text: 'All',
+  onChange: (selectedValues, event) => {
+    // selectedValues 是全选后的选中值数组
+  },
+};
+
+<CheckboxGroup value={[2, 4]} data={data1} validtor={validtorRule} />
+
+// rows 多行排列："0:2|3:5|6" 表示第 0-2 项第一行，第 3-5 项第二行，第 6 项第三行
+<CheckboxGroup
+  label="Example with label : "
+  value={[2, 4]}
+  selectAll={selectAll}
+  tipData={{ placement: 'topRight', overlayStyle: { fontWeight: 'bold' } }}
+  data={data}
+  rows={'0:2|3:5|6'}
+  tipStyle={{ color: 'red' }}
+  tipValidatorClass="custom-validator-tip"
+  validtor={validtorRule}
+/>
+```
+
