@@ -1,0 +1,293 @@
+/* 应用级样式 — 图标用法指南页面布局与跨章节工具类 */
+.app-root {
+  min-height: 100vh;
+  background: var(--surface-container-lowest);
+  color: var(--on-surface);
+  font: var(--font-body-m);
+}
+
+/* 内容容器 */
+.page-content {
+  padding: var(--spacing-section) var(--spacing-page) var(--spacing-page);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-gutter);
+  max-width: 96rem;
+  margin: 0 auto;
+}
+
+/* 跨两列章节 */
+.span-2 {
+  grid-column: 1 / -1;
+}
+
+/* 章节内子块（用于 icon+ 多场景演示） */
+.sub-block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-inline);
+}
+
+.sub-head {
+  color: var(--on-surface);
+  font: var(--font-body-m);
+  font-weight: var(--font-weight-semibold);
+}
+
+.sub-desc {
+  color: var(--on-surface-variant);
+  font: var(--font-body-s);
+}
+
+.sub-divider {
+  height: 1px;
+  background: var(--outline-variant);
+  margin: 0.25rem 0;
+}
+
+@media (max-width: 1024px) {
+  .page-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* —— 工具类 —— */
+
+/* 图标 + 文字行内组合（带间距） */
+.iw-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-inline);
+  color: var(--on-surface);
+  font: var(--font-body-m);
+}
+
+.iw-icon--muted {
+  color: var(--on-surface-variant);
+}
+
+/* 图标 + 文字行内组合（紧凑间距，用于 Tag/按钮内文） */
+.iw-icon--tight {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+/* 颜色继承 demo：每个色块 */
+.color-tile {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 5rem;
+}
+
+.color-tile__swatch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.color-tile__label {
+  color: var(--on-surface-variant);
+  font: var(--font-caption-m);
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+/* 可点击图标工具栏 */
+.icon-toolbar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-gutter);
+  padding: var(--spacing-inline) var(--spacing-gutter);
+  background: var(--surface-variant);
+  border-radius: var(--radius-container);
+}
+
+.icon-toolbar .icon-toolbar__item {
+  color: var(--on-surface);
+}
+
+.icon-toolbar .icon-toolbar__item:hover {
+  color: var(--primary);
+}
+
+/* 侧边导航 demo 与说明并排 */
+.sidenav-layout {
+  display: flex;
+  gap: var(--spacing-gutter);
+  flex-wrap: wrap;
+}
+
+.sidenav-layout__desc {
+  flex: 1;
+  min-width: 16rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-inline);
+  color: var(--on-surface-variant);
+  font: var(--font-body-s);
+}
+
+/* 表单标签 + 帮助图标 */
+.form-label-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-inline);
+}
+
+.form-label-row__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--on-surface);
+  font: var(--font-body-m);
+}
+
+.form-label-row__label .help-icon {
+  color: var(--on-surface-variant);
+  cursor: pointer;
+}
+
+/* Dropdown 触发器 */
+.dd-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--radius-base);
+  color: var(--on-surface);
+  cursor: pointer;
+}
+
+.dd-trigger:hover {
+  background: var(--surface-variant);
+  color: var(--primary);
+}
+
+/* 状态强调块（S13） */
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-gutter);
+}
+
+@media (max-width: 1024px) {
+  .status-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.status-block {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-inline);
+  padding: var(--spacing-gutter);
+  border-radius: var(--radius-container);
+}
+
+.status-block__icon {
+  flex: none;
+}
+
+.status-block__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.status-block__label {
+  font: var(--font-body-m);
+  font-weight: var(--font-weight-semibold);
+}
+
+.status-block__desc {
+  font: var(--font-caption-m);
+}
+
+.status-block--success {
+  background: var(--success-container);
+  color: var(--success);
+}
+.status-block--success .status-block__label { color: var(--on-surface); }
+
+.status-block--warning {
+  background: var(--warning-container);
+  color: var(--critical);
+}
+.status-block--warning .status-block__label { color: var(--on-surface); }
+
+.status-block--error {
+  background: var(--error-container);
+  color: var(--error);
+}
+.status-block--error .status-block__label { color: var(--on-surface); }
+
+.status-block--info {
+  background: var(--info-container);
+  color: var(--info);
+}
+.status-block--info .status-block__label { color: var(--on-surface); }
+
+/* 空状态 / 加载 */
+.state-row {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-gutter);
+  flex-wrap: wrap;
+}
+
+.state-card {
+  flex: 1;
+  min-width: 12rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-inline);
+  padding: var(--spacing-inset);
+  background: var(--surface-variant);
+  border-radius: var(--radius-container);
+  color: var(--on-surface-variant);
+}
+
+.state-card .spin {
+  color: var(--primary);
+  animation: icon-spin 1s linear infinite;
+}
+
+@keyframes icon-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* 行内 code */
+.code-inline {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  background: var(--surface-variant);
+  color: var(--on-surface);
+  padding: 0 0.3rem;
+  border-radius: var(--radius-base);
+  font-size: 0.8125rem;
+}
+
+/* 声明式轻量提示（state 驱动 toast） */
+.app-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 2rem;
+  transform: translateX(-50%);
+  background: var(--inverse-surface);
+  color: var(--inverse-on-surface);
+  padding: 0.625rem 1.25rem;
+  border-radius: var(--radius-base);
+  box-shadow: var(--shadow-md);
+  font: var(--font-body-m);
+  z-index: 1000;
+  animation: toast-in 0.18s ease-out;
+}
+
+@keyframes toast-in {
+  from { opacity: 0; transform: translate(-50%, 0.5rem); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
