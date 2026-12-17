@@ -1,0 +1,113 @@
+.sec-card {
+  background: var(--surface-container-highest);
+  border-radius: var(--radius-container);
+  box-shadow: var(--shadow-card);
+  padding: var(--spacing-inset);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-stack);
+}
+
+.sec-head {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-inline);
+}
+
+.sec-no {
+  flex: none;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: var(--radius-full);
+  background: var(--primary-container);
+  color: var(--primary);
+  font: var(--font-body-m);
+  font-weight: var(--font-weight-semibold);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sec-titlewrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.sec-title {
+  margin: 0;
+  color: var(--on-surface);
+  font: var(--font-headline-m);
+  font-weight: var(--font-weight-semibold);
+}
+
+.sec-desc {
+  margin: 0;
+  color: var(--on-surface-variant);
+  font: var(--font-body-s);
+}
+
+.sec-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-inline);
+}
+
+/* 横向 demo 行 */
+.sec-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--spacing-gutter);
+}
+
+/* demo 子项：图标 + 文案 */
+.demo-tile {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 4.5rem;
+}
+
+.demo-tile .demo-icon {
+  color: var(--on-surface);
+}
+
+.demo-tile .demo-label {
+  color: var(--on-surface-variant);
+  font: var(--font-caption-m);
+}
+
+/* 行内图标+文字组合通用 */
+.inline-with-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-inline);
+  color: var(--on-surface);
+  font: var(--font-body-m);
+}
+
+/* 说明性脚注 */
+.sec-note {
+  color: var(--on-surface-variant);
+  font: var(--font-body-s);
+  border-top: 1px solid var(--outline-variant);
+  padding-top: var(--spacing-inline);
+  margin-top: 0.25rem;
+}
+
+.sec-note code {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  background: var(--surface-variant);
+  color: var(--on-surface);
+  padding: 0 0.3rem;
+  border-radius: var(--radius-base);
+}
+
+/* demo 区背景变体：inner sub-region（Level 2） */
+.sec-body--inset {
+  background: var(--surface-variant);
+  border-radius: var(--radius-container);
+  padding: var(--spacing-gutter);
+}

@@ -1,0 +1,7 @@
+.sidenav-demo {
+  background: var(--surface-container-highest);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-container);
+  padding: var(--spacing-inline) 0;
+  width: 16rem;
+}
