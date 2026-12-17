@@ -19,12 +19,14 @@
  *                          GridLayout 的 Row/Col——根包具名不在白名单内）
  *   6. PANEL_NO_DESTRUCT    `import ... from '@cloudsop/eview-ui/Panel'` 默认导入后同文件无
  *                          `const { Panel` 解构（默认导出不是 Panel 组件，直接用必炸）
- *   7. SHIM_PATH_RESIDUE    Icon 旧路径残留（`@/shared/SvgIcon` 已删 / `assets/shared/icon` /
- *                          `public/shared/icon(plus)` 源 import）——应 `import { Icon, ... } from '@/shared/Icon'`
- *                          （`@/shared/Icon` 是新核心模块，合法，不报）
+ *   7. SHIM_PATH_RESIDUE    Icon 源路径残留（`assets/shared/icon` /
+ *                          `public/shared/icon(plus)` 源 import——源共享件不搬入）
+ *                          ——lucide 用 `import { Icon } from '@/shared/Icon'`、
+ *                          IconPlus 用 `import { SvgIcon, useIcon } from '@/shared/SvgIcon'`
+ *                          （`@/shared/Icon` 与 `@/shared/SvgIcon` 均为核心模块，合法，不报）
  *   8. EVUI_ICON_FORBIDDEN  图标策略违例：导入 eview-ui/Icon（名体系不同）、
  *                          eview-ui/SvgIcon、eview-ui/svg-icons（废弃）、
- *                          eview-ui/IconButton（废弃）——图标统一 @/shared/Icon
+ *                          eview-ui/IconButton（废弃）——图标统一 @/shared/Icon(lucide)/@/shared/SvgIcon(IconPlus)
  *   9. TAB_DATA_PROP        `<Tab>` 上挂了 data（禁止）—— eview-ui Tab 同样是 TabItem
  *                          children 驱动，data 是 Select 系/Wizards 等的 prop
  *   10. LEGACY_PRO_USED     旧版组件导入（有 Pro 版的组件一律用 Pro 版）：
@@ -60,7 +62,7 @@ function walk(dir, root, out) {
     const full = path.join(dir, ent.name);
     if (ent.isDirectory()) {
       const rel = path.relative(root, full).replace(/\\/g, '/');
-      if (rel === 'src/shared/Icon') continue;
+      if (rel === 'src/shared/Icon' || rel === 'src/shared/SvgIcon') continue;
       walk(full, root, out);
     } else if (EXTS.has(path.extname(ent.name))) out.push(full);
   }
@@ -151,12 +153,12 @@ function main() {
           detail: line.trim() + ' —— 统一子路径默认导入：import X from "@cloudsop/eview-ui/X"（具名仅限子路径 TabItem/Row/Col）',
         });
       }
-      // 7. Icon 旧路径残留（@/shared/SvgIcon 已删 / assets·public/shared/icon(plus) 源 import）
-      //    @/shared/Icon 是新核心模块（合法），不报；此处只抓废弃/源路径
-      if (/\bfrom\s+['"][^'"]*(?:@\/shared\/SvgIcon|(?:assets|public)\/shared\/icon(?:-plus)?)['"]/.test(line)) {
+      // 7. Icon 源路径残留（assets·public/shared/icon(plus) 源 import——源共享件不搬入）
+      //    @/shared/Icon（lucide）与 @/shared/SvgIcon（IconPlus）均为核心模块（合法），不报
+      if (/\bfrom\s+['"][^'"]*(?:assets|public)\/shared\/icon(?:-plus)?['"]/.test(line)) {
         violations.push({
           file: rel, line: ln, code: 'SHIM_PATH_RESIDUE',
-          detail: line.trim() + ' —— 应改为 import { Icon, useIconUrl } from "@/shared/Icon"（@/shared/SvgIcon 已删；源 public/shared/icon(plus).jsx 不搬入）',
+          detail: line.trim() + ' —— 源 public/shared/icon(plus).jsx 不搬入；lucide 用 import { Icon } from "@/shared/Icon"，IconPlus 用 import { SvgIcon, useIcon } from "@/shared/SvgIcon"',
         });
       }
       // 8. 图标策略违例（eview-ui Icon 名体系不同 / SvgIcon / svg-icons / IconButton 废弃）
@@ -164,7 +166,7 @@ function main() {
           /\bfrom\s+['"](?:@cloudsop\/)?eview-ui\/svg-icons/.test(line)) {
         violations.push({
           file: rel, line: ln, code: 'EVUI_ICON_FORBIDDEN',
-          detail: line.trim() + ' —— 图标统一用 @/shared/Icon；eview-ui Icon（名体系不同）、SvgIcon/svg-icons（废弃）、IconButton（废弃）均禁用',
+          detail: line.trim() + ' —— 图标统一用 @/shared/Icon（lucide）/ @/shared/SvgIcon（IconPlus）；eview-ui Icon（名体系不同）、SvgIcon/svg-icons（废弃）、IconButton（废弃）均禁用',
         });
       }
     }
@@ -216,7 +218,7 @@ function main() {
     EVUI_UNSCOPED_IMPORT: '裸包名导入（真实包名 @cloudsop/eview-ui）',
     EVUI_ROOT_IMPORT: 'eview-ui 根包具名导入（应子路径默认导入）',
     PANEL_NO_DESTRUCT: 'Panel 默认导入未解构',
-    SHIM_PATH_RESIDUE: 'Icon 旧路径残留（@/shared/SvgIcon 已删 / assets·public/shared/icon(plus) 源 import）',
+    SHIM_PATH_RESIDUE: 'Icon 源路径残留（assets·public/shared/icon(plus) 源 import——源共享件不搬入）',
     EVUI_ICON_FORBIDDEN: '图标策略违例（导入 eview-ui Icon/SvgIcon/svg-icons/IconButton）',
     TAB_DATA_PROP: 'Tab 挂 data（应 TabItem children 驱动）',
     LEGACY_PRO_USED: '旧版 Pro 组件导入（有 Pro 版一律用 Pro 版）',
